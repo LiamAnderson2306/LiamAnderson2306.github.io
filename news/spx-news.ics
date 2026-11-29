@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:day-2026-11-16@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:🚫 TJR: NO TRADE (Fed Chair speaks)
@@ -22,7 +22,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-11-17@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:⚠️ TJR: CAUTION (news before the open)
@@ -37,7 +37,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-11-18@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:🚫 TJR: NO TRADE (Big-4 news)
@@ -49,7 +49,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-11-19@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:⚠️ TJR: CAUTION (news before the open)
@@ -63,7 +63,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-11-20@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:⏳ TJR: WAIT (wait till 10:30am NY)
@@ -78,7 +78,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-11-23@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:⏳ TJR: WAIT (wait till 10:15am NY)
@@ -93,7 +93,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-11-24@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:⏳ TJR: WAIT (wait till 10:30am NY)
@@ -106,17 +106,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-11-25@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:⚠️ TJR: CAUTION (holiday next)
 DESCRIPTION:TJR verdict for Wednesday 25 November: CAUTION\n- US holiday ne
  xt trading day: low volume\, choppy. TJR uses half size\, so half risk or 
  skip.\n- RED Core PCE Price Index m/m at 8:30am NY (before the open): look
-  at the reaction first. A big spike or big wicks = no trade today.\n- RED 
- Prelim GDP q/q at 8:30am NY (before the open): look at the reaction first.
-  A big spike or big wicks = no trade today.\n- ORANGE Prelim GDP Price Ind
- ex q/q at 8:30am NY (before the open): look at the reaction first. A big s
+  at the reaction first. A big spike or big wicks = no trade today.\n- ORAN
+ GE Prelim GDP Price Index q/q at 8:30am NY (before the open): look at the 
+ reaction first. A big spike or big wicks = no trade today.\n- RED Prelim G
+ DP q/q at 8:30am NY (before the open): look at the reaction first. A big s
  pike or big wicks = no trade today.\n- 2 red folders today: lower-probabil
  ity day\, A+ setups only.\n\nYour window: 9:30-11:00am New York = 10:30pm-
  12:00am Perth.\nMore: https://liamanderson2306.github.io/news/
@@ -124,7 +124,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-11-26@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:🚫 TJR: NO TRADE (US stock market holiday)
@@ -135,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-11-27@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:⚠️ TJR: CAUTION (half day)
@@ -146,8 +146,70 @@ DESCRIPTION:TJR verdict for Friday 27 November: CAUTION\n- Half day: the ma
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:day-2026-11-30@liamanderson2306.github.io
+DTSTAMP:20261129T134059Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:✅ TJR: OK (no big US news)
+DESCRIPTION:TJR verdict for Monday 30 November: OK\n- No US red or orange n
+ ews in your window.\n\nYour window: 9:30-11:00am New York = 10:30pm-12:00a
+ m Perth.\nMore: https://liamanderson2306.github.io/news/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:day-2026-12-01@liamanderson2306.github.io
+DTSTAMP:20261129T134059Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:⏳ TJR: WAIT (wait till 10:30am NY)
+DESCRIPTION:TJR verdict for Tuesday 01 December: WAIT\n- ORANGE ISM Manufac
+ turing PMI at 10:00am NY (inside your window): hands off for 30 minutes. I
+ f it spikes the market\, you're done for the day.\n- ORANGE JOLTS Job Open
+ ings at 10:00am NY (inside your window): hands off for 30 minutes. If it s
+ pikes the market\, you're done for the day.\n\nYour window: 9:30-11:00am N
+ ew York = 10:30pm-12:00am Perth.\nMore: https://liamanderson2306.github.io
+ /news/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:day-2026-12-02@liamanderson2306.github.io
+DTSTAMP:20261129T134059Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:✅ TJR: OK (no big US news)
+DESCRIPTION:TJR verdict for Wednesday 02 December: OK\n- No US red or orang
+ e news in your window.\n\nYour window: 9:30-11:00am New York = 10:30pm-12:
+ 00am Perth.\nMore: https://liamanderson2306.github.io/news/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:day-2026-12-03@liamanderson2306.github.io
+DTSTAMP:20261129T134059Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:⏳ TJR: WAIT (wait till 10:30am NY)
+DESCRIPTION:TJR verdict for Thursday 03 December: WAIT\n- ORANGE ISM Servic
+ es PMI at 10:00am NY (inside your window): hands off for 30 minutes. If it
+  spikes the market\, you're done for the day.\n\nYour window: 9:30-11:00am
+  New York = 10:30pm-12:00am Perth.\nMore: https://liamanderson2306.github.
+ io/news/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:day-2026-12-04@liamanderson2306.github.io
+DTSTAMP:20261129T134059Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:🚫 TJR: NO TRADE (Big-4 news)
+DESCRIPTION:TJR verdict for Friday 04 December: NO TRADE\n- Big-4 news: Non
+ -Farm Employment Change at 8:30am NY. TJR: 'call it quits\, live to trade 
+ another day'.\n\nYour window: 9:30-11:00am New York = 10:30pm-12:00am Pert
+ h.\nMore: https://liamanderson2306.github.io/news/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:37b59bab2305d8fc@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART:20261116T170000Z
 DTEND:20261116T174500Z
 SUMMARY:🔴 Fed Chairman Warsh Speaks (12:00pm NY)
@@ -168,7 +230,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:761b73f9b7afdbce@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART:20261117T133000Z
 DTEND:20261117T134500Z
 SUMMARY:🔴 Core Retail Sales m/m + 1 more (8:30am NY)
@@ -191,7 +253,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1497c35e9cb5799c@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART:20261118T190000Z
 DTEND:20261118T193000Z
 SUMMARY:🔴 FOMC Meeting Minutes (2:00pm NY)
@@ -212,7 +274,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:272f68eb9db26a66@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART:20261119T133000Z
 DTEND:20261119T134500Z
 SUMMARY:🟠 Philly Fed Manufacturing Index + 1 more (8:30am NY)
@@ -230,7 +292,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cb3cff846eee9303@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART:20261120T150000Z
 DTEND:20261120T151500Z
 SUMMARY:🟠 Revised UoM Consumer Sentiment + 1 more (10:00am NY)
@@ -248,7 +310,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bf5aab80f466f0ed@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART:20261120T170000Z
 DTEND:20261120T174500Z
 SUMMARY:🟠 President Trump Speaks (12:00pm NY)
@@ -263,7 +325,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f34259d4ab8b51c7@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART:20261123T144500Z
 DTEND:20261123T150000Z
 SUMMARY:🟠 Flash Manufacturing PMI + 1 more (9:45am NY)
@@ -281,7 +343,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:69e35ee330f6568d@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART:20261124T150000Z
 DTEND:20261124T151500Z
 SUMMARY:🟠 CB Consumer Confidence (10:00am NY)
@@ -298,7 +360,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b9deacd67f3bcb45@liamanderson2306.github.io
-DTSTAMP:20261129T030301Z
+DTSTAMP:20261129T134059Z
 DTSTART:20261125T133000Z
 DTEND:20261125T134500Z
 SUMMARY:🔴 Core PCE Price Index m/m + 2 more (8:30am NY)
@@ -319,5 +381,83 @@ ACTION:DISPLAY
 DESCRIPTION:Core PCE Price Index m/m + 2 more in 15 minutes
 TRIGGER:-PT15M
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:38f531ec1231d0b8@liamanderson2306.github.io
+DTSTAMP:20261129T134059Z
+DTSTART:20261201T150000Z
+DTEND:20261201T151500Z
+SUMMARY:🟠 ISM Manufacturing PMI + 1 more (10:00am NY)
+DESCRIPTION:ORANGE news at 10:00am New York.\n\n- ISM Manufacturing PMI: fo
+ recast 55.2\, previous 55.5\n- JOLTS Job Openings: forecast 7.49M\, previo
+ us 7.52M\n\nHistory (S&P 2018-2026): the first 5 minutes usually swing 0.2
+ 08%\, about 1.8x a normal 5 minutes.\n- If stronger than forecast: S&P hig
+ her 5 min later in 76% of 41 (PROVEN)\n- If weaker than forecast: S&P lowe
+ r 5 min later in 65% of 49 (LEANING)\n(PROVEN means more likely\, not cert
+ ain.)\n\nTJR today: WAIT (wait till 10:30am NY).\n\nWhere to watch:\n- The
+  numbers as they come out: Forex Factory calendar: https://www.forexfactor
+ y.com/calendar\n- The market reaction: CNBC Television on YouTube: https:/
+ /www.youtube.com/@CNBCtelevision
+URL:https://www.forexfactory.com/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adf6ffc40b835bb7@liamanderson2306.github.io
+DTSTAMP:20261129T134059Z
+DTSTART:20261203T150000Z
+DTEND:20261203T151500Z
+SUMMARY:🟠 ISM Services PMI (10:00am NY)
+DESCRIPTION:ORANGE news at 10:00am New York.\n\n- ISM Services PMI: forecas
+ t 54.6\, previous 54.5\n\nHistory (S&P 2018-2026): the first 5 minutes usu
+ ally swing 0.2%\, about 1.7x a normal 5 minutes.\n- If weaker than forecas
+ t: S&P lower 15 min later in 80% of 35 (PROVEN)\n(PROVEN means more likely
+ \, not certain.)\n\nTJR today: WAIT (wait till 10:30am NY).\n\nWhere to wa
+ tch:\n- The numbers as they come out: Forex Factory calendar: https://www.
+ forexfactory.com/calendar\n- The market reaction: CNBC Television on YouTu
+ be: https://www.youtube.com/@CNBCtelevision
+URL:https://www.forexfactory.com/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fcf89ff5657e547a@liamanderson2306.github.io
+DTSTAMP:20261129T134059Z
+DTSTART:20261204T133000Z
+DTEND:20261204T134500Z
+SUMMARY:🔴 Average Hourly Earnings m/m + 2 more (8:30am NY)
+DESCRIPTION:RED news at 8:30am New York.\n\n- Average Hourly Earnings m/m: 
+ forecast 0.3%\, previous 0.4%\n- Non-Farm Employment Change: forecast 92K\
+ , previous 165K\n- Unemployment Rate: forecast 4.1%\, previous 4.1%\n\nHis
+ tory (S&P 2018-2026): the first 5 minutes usually swing 0.379%\, about 6.5
+ x a normal 5 minutes.\n- If stronger than forecast: S&P higher 15 min late
+ r in 66% of 44 (LEANING)\n(PROVEN means more likely\, not certain.)\n\nTJR
+  today: NO TRADE (Big-4 news).\n\nWhere to watch:\n- The numbers as they c
+ ome out: Forex Factory calendar: https://www.forexfactory.com/calendar\n- 
+ The market reaction: CNBC Television on YouTube: https://www.youtube.com/@
+ CNBCtelevision
+URL:https://www.forexfactory.com/calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Average Hourly Earnings m/m + 2 more in 15 minutes
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37d103d28cbd0b82@liamanderson2306.github.io
+DTSTAMP:20261129T134059Z
+DTSTART:20261204T150000Z
+DTEND:20261204T151500Z
+SUMMARY:🟠 Prelim UoM Consumer Sentiment + 1 more (10:00am NY)
+DESCRIPTION:ORANGE news at 10:00am New York.\n\n- Prelim UoM Consumer Senti
+ ment: forecast 53.1\, previous 51.0\n- Prelim UoM Inflation Expectations: 
+ forecast -\, previous 4.3%\n\nHistory (S&P 2018-2026): the first 5 minutes
+  usually swing 0.182%\, about 1.6x a normal 5 minutes.\n- No reliable dire
+ ction: expect a big move\, not a known direction.\n(PROVEN means more like
+ ly\, not certain.)\n\nTJR today: NO TRADE (Big-4 news).\n\nWhere to watch:
+ \n- The numbers as they come out: Forex Factory calendar: https://www.fore
+ xfactory.com/calendar\n- The market reaction: CNBC Television on YouTube: 
+ https://www.youtube.com/@CNBCtelevision
+URL:https://www.forexfactory.com/calendar
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-11-14",
   "2026-11-15",
   "2026-11-16",
   "2026-11-17",
@@ -12,9 +11,22 @@
   "2026-11-24",
   "2026-11-25",
   "2026-11-26",
-  "2026-11-27"
+  "2026-11-27",
+  "2026-11-29",
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04"
  ],
  "events": {
+  "Average Hourly Earnings m/m|1796391000": {
+   "forecast": "0.3%",
+   "impact": "High",
+   "previous": "0.4%",
+   "title": "Average Hourly Earnings m/m",
+   "ts": 1796391000
+  },
   "Bank Holiday|1795698000": {
    "forecast": "",
    "impact": "Holiday",
@@ -71,6 +83,34 @@
    "title": "Flash Services PMI",
    "ts": 1795445100
   },
+  "ISM Manufacturing PMI|1796137200": {
+   "forecast": "55.2",
+   "impact": "Medium",
+   "previous": "55.5",
+   "title": "ISM Manufacturing PMI",
+   "ts": 1796137200
+  },
+  "ISM Services PMI|1796310000": {
+   "forecast": "54.6",
+   "impact": "Medium",
+   "previous": "54.5",
+   "title": "ISM Services PMI",
+   "ts": 1796310000
+  },
+  "JOLTS Job Openings|1796137200": {
+   "forecast": "7.49M",
+   "impact": "Medium",
+   "previous": "7.52M",
+   "title": "JOLTS Job Openings",
+   "ts": 1796137200
+  },
+  "Non-Farm Employment Change|1796391000": {
+   "forecast": "92K",
+   "impact": "High",
+   "previous": "165K",
+   "title": "Non-Farm Employment Change",
+   "ts": 1796391000
+  },
   "Philly Fed Manufacturing Index|1795095000": {
    "forecast": "20.6",
    "impact": "Medium",
@@ -91,6 +131,20 @@
    "previous": "3.4%",
    "title": "Prelim GDP q/q",
    "ts": 1795613400
+  },
+  "Prelim UoM Consumer Sentiment|1796396400": {
+   "forecast": "53.1",
+   "impact": "Medium",
+   "previous": "51.0",
+   "title": "Prelim UoM Consumer Sentiment",
+   "ts": 1796396400
+  },
+  "Prelim UoM Inflation Expectations|1796396400": {
+   "forecast": "",
+   "impact": "Medium",
+   "previous": "4.3%",
+   "title": "Prelim UoM Inflation Expectations",
+   "ts": 1796396400
   },
   "President Trump Speaks|1795194000": {
    "forecast": "",
@@ -126,6 +180,13 @@
    "previous": "200K",
    "title": "Unemployment Claims",
    "ts": 1795095000
+  },
+  "Unemployment Rate|1796391000": {
+   "forecast": "4.1%",
+   "impact": "High",
+   "previous": "4.1%",
+   "title": "Unemployment Rate",
+   "ts": 1796391000
   }
  }
 }
