@@ -1,7 +1,5 @@
 {
  "covered": [
-  "2026-11-15",
-  "2026-11-16",
   "2026-11-17",
   "2026-11-18",
   "2026-11-19",
@@ -62,13 +60,6 @@
    "title": "FOMC Meeting Minutes",
    "ts": 1795028400
   },
-  "Fed Chairman Warsh Speaks|1794848400": {
-   "forecast": "",
-   "impact": "High",
-   "previous": "",
-   "title": "Fed Chairman Warsh Speaks",
-   "ts": 1794848400
-  },
   "Flash Manufacturing PMI|1795445100": {
    "forecast": "54.5",
    "impact": "Medium",
@@ -84,7 +75,7 @@
    "ts": 1795445100
   },
   "ISM Manufacturing PMI|1796137200": {
-   "forecast": "55.2",
+   "forecast": "55.0",
    "impact": "Medium",
    "previous": "55.5",
    "title": "ISM Manufacturing PMI",
@@ -98,14 +89,14 @@
    "ts": 1796310000
   },
   "JOLTS Job Openings|1796137200": {
-   "forecast": "7.49M",
+   "forecast": "7.44M",
    "impact": "Medium",
    "previous": "7.52M",
    "title": "JOLTS Job Openings",
    "ts": 1796137200
   },
   "Non-Farm Employment Change|1796391000": {
-   "forecast": "92K",
+   "forecast": "94K",
    "impact": "High",
    "previous": "165K",
    "title": "Non-Farm Employment Change",
@@ -133,7 +124,7 @@
    "ts": 1795613400
   },
   "Prelim UoM Consumer Sentiment|1796396400": {
-   "forecast": "53.1",
+   "forecast": "53.4",
    "impact": "Medium",
    "previous": "51.0",
    "title": "Prelim UoM Consumer Sentiment",
