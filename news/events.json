@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-11-17",
   "2026-11-18",
   "2026-11-19",
   "2026-11-20",
@@ -46,13 +45,6 @@
    "title": "Core PCE Price Index m/m",
    "ts": 1795613400
   },
-  "Core Retail Sales m/m|1794922200": {
-   "forecast": "0.4%",
-   "impact": "High",
-   "previous": "0.9%",
-   "title": "Core Retail Sales m/m",
-   "ts": 1794922200
-  },
   "FOMC Meeting Minutes|1795028400": {
    "forecast": "",
    "impact": "High",
@@ -96,7 +88,7 @@
    "ts": 1796137200
   },
   "Non-Farm Employment Change|1796391000": {
-   "forecast": "94K",
+   "forecast": "92K",
    "impact": "High",
    "previous": "165K",
    "title": "Non-Farm Employment Change",
@@ -143,13 +135,6 @@
    "previous": "",
    "title": "President Trump Speaks",
    "ts": 1795194000
-  },
-  "Retail Sales m/m|1794922200": {
-   "forecast": "0.1%",
-   "impact": "High",
-   "previous": "0.8%",
-   "title": "Retail Sales m/m",
-   "ts": 1794922200
   },
   "Revised UoM Consumer Sentiment|1795186800": {
    "forecast": "51.7",
