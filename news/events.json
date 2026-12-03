@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-11-18",
   "2026-11-19",
   "2026-11-20",
   "2026-11-22",
@@ -44,13 +43,6 @@
    "previous": "0.3%",
    "title": "Core PCE Price Index m/m",
    "ts": 1795613400
-  },
-  "FOMC Meeting Minutes|1795028400": {
-   "forecast": "",
-   "impact": "High",
-   "previous": "",
-   "title": "FOMC Meeting Minutes",
-   "ts": 1795028400
   },
   "Flash Manufacturing PMI|1795445100": {
    "forecast": "54.5",
