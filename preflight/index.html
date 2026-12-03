@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Pre-Flight">
+<meta name="theme-color" content="#0c0f12">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>Pre-Flight</title>
+<style>
+/* Layout: one thumb-reachable column. Today's TJR verdict on top, the checklist in five short sections,
+   a sticky status bar at the bottom; the "Let it run" screen takes over once a trade is placed. */
+:root{
+  --bg:#0c0f12; --card:#151a1f; --card2:#1c2228; --ink:#eaeef2; --muted:#8a949e; --line:#262d34;
+  --go:#2fd37f; --go-ink:#06210f; --stop:#ff5b52; --wait:#ffb22e; --wait-ink:#2b1c00; --accent:#56c3ff;
+  --ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;
+  --round:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme: light){
+  :root{--bg:#f2f4f6;--card:#ffffff;--card2:#eef1f4;--ink:#12171c;--muted:#5d6670;--line:#dde2e7;--go:#119a57;--go-ink:#ffffff;--stop:#d93a32;--wait:#c27800;--wait-ink:#ffffff;--accent:#0a7cc2;color-scheme:light}
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.45 var(--ui);-webkit-font-smoothing:antialiased;
+  padding:env(safe-area-inset-top,0px) max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+main{max-width:560px;margin:0 auto;padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 10px}
+h1{font:800 28px/1 var(--round);letter-spacing:-.01em;margin:0}
+h1 small{display:block;font:500 13px var(--ui);color:var(--muted);margin-top:4px;letter-spacing:0}
+.ring{width:54px;height:54px;flex:none;position:relative}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font:700 14px var(--round);font-variant-numeric:tabular-nums}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:12px}
+.eyebrow{font:700 11.5px var(--ui);letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.verdict{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pill{font:800 13px var(--round);letter-spacing:.04em;padding:5px 10px;border-radius:999px}
+.p-NO{background:var(--stop);color:#fff} .p-WAIT,.p-CAUTION{background:var(--wait);color:var(--wait-ink)} .p-OK{background:var(--go);color:var(--go-ink)} .p-unk{background:var(--card2);color:var(--muted)}
+.vshort{font-weight:600}
+.window{margin-top:8px;color:var(--muted);font-size:14.5px}
+.window b{color:var(--ink)}
+.news{list-style:none;margin:8px 0 0;padding:0;font-size:14.5px}
+.news li{display:flex;gap:8px;padding:3px 0}
+.news .t{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;flex:none;margin-top:8px}
+.dot.High{background:var(--stop)} .dot.Medium{background:var(--wait)}
+details.why{margin-top:6px;color:var(--muted);font-size:14px}
+details.why summary{cursor:pointer}
+.rule{font-size:14px;color:var(--muted);margin:10px 2px 0}
+.rule b{color:var(--ink)}
+section.group{margin-top:18px}
+section.group h2{font:700 15px var(--round);margin:0 2px 6px;display:flex;justify-content:space-between}
+section.group h2 span{color:var(--muted);font:600 13px var(--ui)}
+.item{width:100%;display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;text-align:left;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:13px 14px;margin-top:6px;min-height:56px}
+.item .box{width:28px;height:28px;border-radius:9px;border:2px solid var(--muted);display:grid;place-items:center;transition:background .15s,border-color .15s}
+.item .box svg{width:18px;height:18px;opacity:0;transform:scale(.6);transition:opacity .15s,transform .15s}
+.item[aria-checked="true"]{border-color:color-mix(in srgb,var(--go) 55%,var(--line))}
+.item[aria-checked="true"] .box{background:var(--go);border-color:var(--go)}
+.item[aria-checked="true"] .box svg{opacity:1;transform:none}
+.item .q{font-weight:600;line-height:1.35}
+.item .src{display:block;font-weight:400;font-size:12.5px;color:var(--muted);margin-top:3px}
+.item[aria-checked="true"] .q{color:color-mix(in srgb,var(--ink) 80%,var(--muted))}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.bar .in{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:8px}
+.go{width:100%;border:0;border-radius:14px;padding:15px;font:800 17px var(--round);letter-spacing:.02em}
+.go.ready{background:var(--go);color:var(--go-ink)}
+.go.blocked{background:var(--card2);color:var(--muted)}
+.go.stop{background:var(--stop);color:#fff}
+.sub{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--muted)}
+.link{background:none;border:0;color:var(--accent);font-weight:600;padding:4px 0}
+/* let it run */
+.run{position:fixed;inset:0;z-index:20;background:var(--bg);overflow:auto;
+  padding:calc(24px + env(safe-area-inset-top,0px)) max(20px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px))}
+.run .in{max-width:560px;margin:0 auto}
+.run h2{font:900 52px/0.95 var(--round);letter-spacing:-.02em;margin:10px 0 6px;color:var(--go)}
+.run .timer{font:700 20px var(--round);font-variant-numeric:tabular-nums;color:var(--muted)}
+.run ul{list-style:none;padding:0;margin:20px 0 0}
+.run li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 15px;margin-top:8px;font-weight:600;display:flex;gap:12px}
+.run li .n{font:800 15px var(--round);color:var(--accent);flex:none;width:18px}
+.run li.allowed{border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
+.results{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.results button{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px 8px;font-weight:700}
+.results .w{color:var(--go)} .results .l{color:var(--stop)}
+.hist{list-style:none;margin:0;padding:0;font-size:14.5px}
+.hist li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--line)}
+.hist li:last-child{border-bottom:0}
+.muted{color:var(--muted)} .ok{color:var(--go)} .bad{color:var(--stop)} .warn{color:var(--wait)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Pre-Flight<small>TJR checklist · tick every box before you trade</small></h1>
+    <div class="ring" aria-label="Checklist progress"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" fill="none" stroke="var(--line)" stroke-width="3.5"/><circle id="ringArc" cx="18" cy="18" r="15.5" fill="none" stroke="var(--go)" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="0 100" pathLength="100"/></svg><b id="ringTxt">0/18</b></div>
+  </header>
+
+  <section class="card" aria-live="polite">
+    <p class="eyebrow">Today's TJR verdict · <span id="sessDay">New York session</span></p>
+    <div class="verdict"><span class="pill p-unk" id="vPill">LOADING</span><span class="vshort" id="vShort">Checking the news calendar…</span></div>
+    <div class="window" id="window"></div>
+    <ul class="news" id="news"></ul>
+    <details class="why" id="whyBox" hidden><summary>Why</summary><ul id="why"></ul></details>
+  </section>
+  <p class="rule"><b>Not sure? Leave it unticked.</b> Any unticked box means no trade. That's TJR's rule, not a suggestion.</p>
+
+  <div id="groups"></div>
+
+  <section class="card" id="histCard">
+    <p class="eyebrow">Your trades on this phone · <span id="histCount">0 of 30</span> checklist trades</p>
+    <ul class="hist" id="hist"></ul>
+  </section>
+  <p class="rule muted" style="text-align:center">The checklist resets each New York session. Saved on this phone only.<br>Not financial advice. Paper first.</p>
+</main>
+
+<div class="bar"><div class="in">
+  <button class="go blocked" id="goBtn" type="button">18 boxes left</button>
+  <div class="sub"><span id="subTxt">Any "no" = no trade.</span><button class="link" id="skipBtn" type="button">No trade today</button></div>
+</div></div>
+
+<div class="run" id="run" hidden role="dialog" aria-modal="true" aria-labelledby="runTitle"><div class="in">
+  <p class="eyebrow">Trade placed</p>
+  <h2 id="runTitle">Let it run.</h2>
+  <div class="timer" id="timer">Running 0:00</div>
+  <ul>
+    <li><span class="n">1</span>Your stop and target are on the order. Hands off.</li>
+    <li><span class="n">2</span>Never move your stop further away. Not once.</li>
+    <li><span class="n">3</span>Don't close it early because it's scary, or because it's up a little.</li>
+    <li class="allowed"><span class="n">✓</span>The only move allowed: take half off at target 1, then move your stop to break-even.</li>
+    <li><span class="n">4</span>Close the chart. Walk away. Come back later.</li>
+  </ul>
+  <p class="eyebrow" style="margin-top:26px">When it's finished, how did it end?</p>
+  <div class="results">
+    <button type="button" class="w" data-res="target">Target hit</button>
+    <button type="button" class="l" data-res="stop">Stopped out</button>
+    <button type="button" data-res="be">Break-even</button>
+    <button type="button" class="warn" data-res="early">I closed it early</button>
+  </div>
+  <p class="rule" style="text-align:center"><button class="link" id="backBtn" type="button">Back to the checklist</button></p>
+</div></div>
+
+<script>
+"use strict";
+const CHECKS = [
+  ["Before the charts", [
+    ["Did you write down how much you'll risk today (1%) before looking at charts?", "Day 13/29: decide risk first"],
+    ["Is this your first trade today?", "Day 29: 1 trade a day"],
+    ["Is it inside your window (see the top), and not in a news wait?", "Day 29: first 90 minutes of the New York open only"],
+    ["Is it the S&P 500 and nothing else?", "Day 29: one market until you're profitable"],
+  ]],
+  ["Direction", [
+    ["Before the open, did you decide from the DAILY chart if today is a buy day or a sell day?", "Day 34-36: daily bias"],
+    ["Do the daily and 4-hour charts point the same way?", "Day 44/49/52: charts disagree = don't trade"],
+    ["Is the S&P actually going somewhere today, not zig-zagging sideways?", "Day 44: chop = don't trade"],
+    ["Is your trade going the same way as today's direction?", "Day 44: against-bias trades are the losing ones"],
+  ]],
+  ["The setup", [
+    ["Did price reach a zone you marked BEFORE the open (not one you found while waiting)?", "Day 36/48b/49: marked zone not hit = no trade"],
+    ["Did price poke past an obvious old high or low and snap back (a sweep)?", "Day 8-12: liquidity sweep"],
+    ["After that, did a candle BODY close past the last swing the other way? A wick doesn't count.", "Day 6: break of structure needs a close"],
+    ["If a 1-hour or 4-hour level was swept: did you wait for the 5-minute pull-back before your 1-minute entry? (Only a 15-min level swept = tick it.)", "TJR 2024-25 recaps: always wait for the 5-min pull-back"],
+    ["Are you entering on a pull-back into the order block or gap (cheap half for a buy, expensive half for a sell)?", "Day 30, 41, 46: entering on the bare break lost him a week"],
+  ]],
+  ["Risk and plan", [
+    ["Is your stop just past the sweep's wick (plus a bit for the spread), with your size worked out from 1%?", "Day 38/39: stop = where you're proven wrong"],
+    ["Is target 1 the next obvious high or low, at least as far away as your stop?", "Day 37: target the next liquidity, 1:1 or better"],
+    ["Is your plan to take HALF off at target 1 and move the stop to break-even?", "Day 18/53 + recaps: his -$4.8k day came from skipping it"],
+    ["Is it on PAPER, risking 1% of the paper balance, with the stop and target set on the order?", "Phase 1: 30 checklist paper trades before Dad's $1 trades"],
+  ]],
+  ["Your head", [
+    ["Are you calm: not angry, not chasing, not trying to win money back?", "Day 11/15/25/27: psychology"],
+  ]],
+];
+const TOTAL = CHECKS.reduce((s, g) => s + g[1].length, 0);
+const KEY = "preflight_v1";
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const TICK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--go-ink)"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+
+// ---------------------------------------------------------------- state (this phone only)
+function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+const S = Object.assign({session: null, checks: {}, placedAt: null, log: []}, load());
+
+// ---------------------------------------------------------------- New York time + the session you're trading
+function nyParts(d = new Date()) {
+  const p = {};
+  for (const x of new Intl.DateTimeFormat("en-US", {timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23", weekday: "short"}).formatToParts(d)) p[x.type] = x.value;
+  return p;
+}
+function sessionDate() {
+  // the session you're about to trade: today in New York until 11:00am, then the next weekday
+  const p = nyParts(), d = new Date(Date.UTC(+p.year, +p.month - 1, +p.day));
+  if (+p.hour * 60 + +p.minute >= 660) d.setUTCDate(d.getUTCDate() + 1);
+  while (d.getUTCDay() === 0 || d.getUTCDay() === 6) d.setUTCDate(d.getUTCDate() + 1);
+  return d.toISOString().slice(0, 10);
+}
+function nyTimeToDate(iso, hh, mm) {
+  // the real moment that is hh:mm New York time on that date (handles daylight saving)
+  let t = Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10), hh + 4, mm);
+  const p = nyParts(new Date(t)), shownMin = +p.hour * 60 + +p.minute;
+  return new Date(t + ((hh * 60 + mm) - shownMin) * 60000);
+}
+const perthTime = d => d.toLocaleTimeString("en-AU", {timeZone: "Australia/Perth", hour: "numeric", minute: "2-digit"}).replace(" ", "").toLowerCase();
+const dayName = iso => new Date(iso + "T12:00:00Z").toLocaleDateString("en-AU", {weekday: "long", day: "numeric", month: "short", timeZone: "UTC"});
+
+// ---------------------------------------------------------------- today's verdict (from the SPX News calendar, updated daily)
+let VERDICT = null;
+async function loadVerdict() {
+  const day = S.session;
+  $("sessDay").textContent = dayName(day);
+  const open = nyTimeToDate(day, 9, 30), close = nyTimeToDate(day, 11, 0);
+  $("window").innerHTML = `Your window: <b>${perthTime(open)} – ${perthTime(close)} Perth</b> (9:30–11:00am New York)`;
+  try {
+    const r = await fetch("../news/verdicts.json", {cache: "no-store"});
+    const data = await r.json();
+    VERDICT = data.days[day] || null;
+  } catch (e) { VERDICT = undefined; }
+  const v = VERDICT;
+  if (!v) {
+    $("vPill").className = "pill p-unk"; $("vPill").textContent = "NOT LOADED";
+    $("vShort").textContent = v === undefined ? "Can't reach the news calendar. Check it yourself before trading." : "This day isn't in the news calendar yet (it loads on Sunday). Check Forex Factory yourself.";
+    $("news").innerHTML = ""; $("whyBox").hidden = true;
+  } else {
+    $("vPill").className = "pill p-" + v.v.split(" ")[0]; $("vPill").textContent = v.v;
+    $("vShort").textContent = v.short.charAt(0).toUpperCase() + v.short.slice(1);
+    $("news").innerHTML = v.news.map(n => `<li><span class="dot ${esc(n.impact)}"></span><span class="t">${esc(n.perth)} Perth</span><span>${esc(n.title)}${n.forecast ? ` <span class="muted">· forecast ${esc(n.forecast)}</span>` : ""}</span></li>`).join("");
+    $("why").innerHTML = v.reasons.map(x => `<li>${esc(x)}</li>`).join("");
+    $("whyBox").hidden = false;
+  }
+  render();
+}
+
+// ---------------------------------------------------------------- checklist
+function renderGroups() {
+  let n = 0, h = "";
+  CHECKS.forEach(([title, items], gi) => {
+    h += `<section class="group"><h2>${esc(title)}<span id="g${gi}"></span></h2>`;
+    for (const [q, src] of items) {
+      h += `<button class="item" type="button" role="checkbox" aria-checked="${!!S.checks[n]}" data-i="${n}"><span class="box">${TICK}</span><span class="q">${esc(q)}<span class="src">${esc(src)}</span></span></button>`;
+      n++;
+    }
+    h += `</section>`;
+  });
+  $("groups").innerHTML = h;
+  $("groups").querySelectorAll(".item").forEach(b => b.onclick = () => {
+    const i = +b.dataset.i;
+    S.checks[i] = !S.checks[i]; save();
+    b.setAttribute("aria-checked", !!S.checks[i]);
+    if (S.checks[i] && navigator.vibrate) navigator.vibrate(8);
+    render();
+  });
+}
+function render() {
+  const done = Object.values(S.checks).filter(Boolean).length, left = TOTAL - done;
+  $("ringTxt").textContent = `${done}/${TOTAL}`;
+  $("ringArc").setAttribute("stroke-dasharray", `${(100 * done / TOTAL).toFixed(1)} 100`);
+  $("ringArc").style.opacity = done ? 1 : 0;
+  let n = 0;
+  CHECKS.forEach(([, items], gi) => { const c = items.filter((_, k) => S.checks[n + k]).length; $("g" + gi).textContent = `${c}/${items.length}`; n += items.length; });
+  const go = $("goBtn"), noTrade = VERDICT && VERDICT.v === "NO TRADE";
+  if (noTrade) { go.className = "go stop"; go.textContent = "NO TRADE today"; $("subTxt").textContent = "TJR's rules say sit this one out."; }
+  else if (left > 0) { go.className = "go blocked"; go.textContent = `${left} box${left > 1 ? "es" : ""} left`; $("subTxt").textContent = 'Any "no" = no trade.'; }
+  else { go.className = "go ready"; go.textContent = "All clear: place it"; $("subTxt").textContent = "Then let it run."; }
+  renderHist();
+}
+$("goBtn").onclick = () => {
+  if (VERDICT && VERDICT.v === "NO TRADE") return;
+  const left = TOTAL - Object.values(S.checks).filter(Boolean).length;
+  if (left > 0) { const first = [...document.querySelectorAll('.item[aria-checked="false"]')][0]; if (first) first.scrollIntoView({behavior: "smooth", block: "center"}); return; }
+  S.placedAt = Date.now(); save(); openRun();
+};
+$("skipBtn").onclick = () => {
+  S.log.unshift({day: S.session, at: Date.now(), res: "skip", ticks: Object.values(S.checks).filter(Boolean).length});
+  S.checks = {}; save(); renderGroups(); render();
+};
+
+// ---------------------------------------------------------------- let it run
+let tick = null;
+function openRun() {
+  $("run").hidden = false; document.body.style.overflow = "hidden";
+  const upd = () => { const s = Math.floor((Date.now() - S.placedAt) / 1000), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
+    $("timer").textContent = `Running ${h ? h + ":" + String(m).padStart(2, "0") : m}:${String(x).padStart(2, "0")}`; };
+  upd(); clearInterval(tick); tick = setInterval(upd, 1000);
+}
+function closeRun() { $("run").hidden = true; document.body.style.overflow = ""; clearInterval(tick); }
+$("backBtn").onclick = closeRun;
+document.querySelectorAll("[data-res]").forEach(b => b.onclick = () => {
+  S.log.unshift({day: S.session, at: S.placedAt, res: b.dataset.res, mins: Math.round((Date.now() - S.placedAt) / 60000)});
+  S.log = S.log.slice(0, 200); S.placedAt = null; S.checks = {}; save();
+  closeRun(); renderGroups(); render();
+});
+
+// ---------------------------------------------------------------- history
+const RES = {target: ["Target hit", "ok"], stop: ["Stopped out", "bad"], be: ["Break-even", "muted"], early: ["Closed early", "warn"], skip: ["No trade", "muted"]};
+function renderHist() {
+  const trades = S.log.filter(x => x.res !== "skip");
+  $("histCount").textContent = `${trades.length} of 30`;
+  const early = trades.filter(x => x.res === "early").length;
+  $("hist").innerHTML = S.log.length ? S.log.slice(0, 12).map(x => `<li><span>${esc(dayName(x.day))}</span><span class="${RES[x.res][1]}">${RES[x.res][0]}${x.mins != null ? ` <span class="muted">· ${x.mins}m</span>` : ""}</span></li>`).join("")
+    + (early ? `<li><span class="warn">Closed early ${early}×</span><span class="muted">Let it run next time</span></li>` : "") : `<li class="muted">Nothing yet. Your first checklist trade shows up here.</li>`;
+}
+
+// ---------------------------------------------------------------- start
+function newSession() {
+  // a new New York session means a fresh checklist (unless a trade is still running)
+  const day = sessionDate();
+  if (S.session === day) return false;
+  S.session = day; if (!S.placedAt) S.checks = {}; save();
+  return true;
+}
+newSession(); renderGroups(); loadVerdict();
+if (S.placedAt) openRun();
+document.addEventListener("visibilitychange", () => { if (!document.hidden && newSession()) { renderGroups(); loadVerdict(); } });
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+</script>
+</body>
+</html>

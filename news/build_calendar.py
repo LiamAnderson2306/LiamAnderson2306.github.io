@@ -220,6 +220,14 @@ L.append("END:VCALENDAR")
 ICS.write_text("\r\n".join(fold(x) for x in L) + "\r\n", encoding="utf-8", newline="")
 print(f"wrote {ICS.name}: {len(groups)} releases, {len(verdicts)} day verdicts")
 
+# the day verdicts as JSON, read by the Pre-Flight checklist app (liamanderson2306.github.io/preflight/)
+(HERE / "verdicts.json").write_text(json.dumps({
+    "updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+    "days": {d.isoformat(): {"v": v, "short": short, "reasons": reasons,
+                             "news": [{"ny": hm(e["ny"]), "perth": hm(e["ny"].astimezone(PERTH)), "title": e["title"], "impact": e["impact"],
+                                       "forecast": e["forecast"]} for e in events if e["day"] == d and e["impact"] in ("High", "Medium")]}
+             for d, (v, short, reasons) in verdicts.items()}}, indent=1), encoding="utf-8")
+
 
 # ------------------------------------------------------------------ 5. a simple web page with the subscribe button
 today = datetime.now(ET).date()

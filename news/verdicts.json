@@ -1,0 +1,250 @@
+{
+ "updated": "2026-12-03T08:53+00:00",
+ "days": {
+  "2026-11-19": {
+   "v": "CAUTION",
+   "short": "news before the open",
+   "reasons": [
+    "ORANGE Philly Fed Manufacturing Index at 8:30am NY (before the open): look at the reaction first. A big spike or big wicks = no trade today.",
+    "ORANGE Unemployment Claims at 8:30am NY (before the open): look at the reaction first. A big spike or big wicks = no trade today."
+   ],
+   "news": [
+    {
+     "ny": "8:30am",
+     "perth": "9:30pm",
+     "title": "Philly Fed Manufacturing Index",
+     "impact": "Medium",
+     "forecast": "20.6"
+    },
+    {
+     "ny": "8:30am",
+     "perth": "9:30pm",
+     "title": "Unemployment Claims",
+     "impact": "Medium",
+     "forecast": "198K"
+    }
+   ]
+  },
+  "2026-11-20": {
+   "v": "WAIT",
+   "short": "wait till 10:30am NY",
+   "reasons": [
+    "ORANGE Revised UoM Consumer Sentiment at 10:00am NY (inside your window): hands off for 30 minutes. If it spikes the market, you're done for the day.",
+    "ORANGE Revised UoM Inflation Expectations at 10:00am NY (inside your window): hands off for 30 minutes. If it spikes the market, you're done for the day."
+   ],
+   "news": [
+    {
+     "ny": "10:00am",
+     "perth": "11:00pm",
+     "title": "Revised UoM Consumer Sentiment",
+     "impact": "Medium",
+     "forecast": "51.7"
+    },
+    {
+     "ny": "10:00am",
+     "perth": "11:00pm",
+     "title": "Revised UoM Inflation Expectations",
+     "impact": "Medium",
+     "forecast": ""
+    },
+    {
+     "ny": "12:00pm",
+     "perth": "1:00am",
+     "title": "President Trump Speaks",
+     "impact": "Medium",
+     "forecast": ""
+    }
+   ]
+  },
+  "2026-11-23": {
+   "v": "WAIT",
+   "short": "wait till 10:15am NY",
+   "reasons": [
+    "ORANGE Flash Manufacturing PMI at 9:45am NY (inside your window): hands off for 30 minutes. If it spikes the market, you're done for the day.",
+    "ORANGE Flash Services PMI at 9:45am NY (inside your window): hands off for 30 minutes. If it spikes the market, you're done for the day."
+   ],
+   "news": [
+    {
+     "ny": "9:45am",
+     "perth": "10:45pm",
+     "title": "Flash Manufacturing PMI",
+     "impact": "Medium",
+     "forecast": "54.5"
+    },
+    {
+     "ny": "9:45am",
+     "perth": "10:45pm",
+     "title": "Flash Services PMI",
+     "impact": "Medium",
+     "forecast": "55.6"
+    }
+   ]
+  },
+  "2026-11-24": {
+   "v": "WAIT",
+   "short": "wait till 10:30am NY",
+   "reasons": [
+    "ORANGE CB Consumer Confidence at 10:00am NY (inside your window): hands off for 30 minutes. If it spikes the market, you're done for the day."
+   ],
+   "news": [
+    {
+     "ny": "10:00am",
+     "perth": "11:00pm",
+     "title": "CB Consumer Confidence",
+     "impact": "Medium",
+     "forecast": "92.4"
+    }
+   ]
+  },
+  "2026-11-25": {
+   "v": "CAUTION",
+   "short": "holiday next",
+   "reasons": [
+    "US holiday next trading day: low volume, choppy. TJR uses half size, so half risk or skip.",
+    "RED Core PCE Price Index m/m at 8:30am NY (before the open): look at the reaction first. A big spike or big wicks = no trade today.",
+    "ORANGE Prelim GDP Price Index q/q at 8:30am NY (before the open): look at the reaction first. A big spike or big wicks = no trade today.",
+    "RED Prelim GDP q/q at 8:30am NY (before the open): look at the reaction first. A big spike or big wicks = no trade today.",
+    "2 red folders today: lower-probability day, A+ setups only."
+   ],
+   "news": [
+    {
+     "ny": "8:30am",
+     "perth": "9:30pm",
+     "title": "Core PCE Price Index m/m",
+     "impact": "High",
+     "forecast": "0.3%"
+    },
+    {
+     "ny": "8:30am",
+     "perth": "9:30pm",
+     "title": "Prelim GDP Price Index q/q",
+     "impact": "Medium",
+     "forecast": "2.3%"
+    },
+    {
+     "ny": "8:30am",
+     "perth": "9:30pm",
+     "title": "Prelim GDP q/q",
+     "impact": "High",
+     "forecast": "3.5%"
+    }
+   ]
+  },
+  "2026-11-26": {
+   "v": "NO TRADE",
+   "short": "US stock market holiday",
+   "reasons": [
+    "US stock market holiday: the NYSE is closed."
+   ],
+   "news": []
+  },
+  "2026-11-27": {
+   "v": "CAUTION",
+   "short": "half day",
+   "reasons": [
+    "Half day: the market closes at 1pm NY. Thin and odd, so reduce risk or skip."
+   ],
+   "news": []
+  },
+  "2026-11-30": {
+   "v": "OK",
+   "short": "no big US news",
+   "reasons": [
+    "No US red or orange news in your window."
+   ],
+   "news": []
+  },
+  "2026-12-01": {
+   "v": "WAIT",
+   "short": "wait till 10:30am NY",
+   "reasons": [
+    "ORANGE ISM Manufacturing PMI at 10:00am NY (inside your window): hands off for 30 minutes. If it spikes the market, you're done for the day.",
+    "ORANGE JOLTS Job Openings at 10:00am NY (inside your window): hands off for 30 minutes. If it spikes the market, you're done for the day."
+   ],
+   "news": [
+    {
+     "ny": "10:00am",
+     "perth": "11:00pm",
+     "title": "ISM Manufacturing PMI",
+     "impact": "Medium",
+     "forecast": "55.0"
+    },
+    {
+     "ny": "10:00am",
+     "perth": "11:00pm",
+     "title": "JOLTS Job Openings",
+     "impact": "Medium",
+     "forecast": "7.44M"
+    }
+   ]
+  },
+  "2026-12-02": {
+   "v": "OK",
+   "short": "no big US news",
+   "reasons": [
+    "No US red or orange news in your window."
+   ],
+   "news": []
+  },
+  "2026-12-03": {
+   "v": "WAIT",
+   "short": "wait till 10:30am NY",
+   "reasons": [
+    "ORANGE ISM Services PMI at 10:00am NY (inside your window): hands off for 30 minutes. If it spikes the market, you're done for the day."
+   ],
+   "news": [
+    {
+     "ny": "10:00am",
+     "perth": "11:00pm",
+     "title": "ISM Services PMI",
+     "impact": "Medium",
+     "forecast": "54.6"
+    }
+   ]
+  },
+  "2026-12-04": {
+   "v": "NO TRADE",
+   "short": "Big-4 news",
+   "reasons": [
+    "Big-4 news: Non-Farm Employment Change at 8:30am NY. TJR: 'call it quits, live to trade another day'."
+   ],
+   "news": [
+    {
+     "ny": "8:30am",
+     "perth": "9:30pm",
+     "title": "Average Hourly Earnings m/m",
+     "impact": "High",
+     "forecast": "0.3%"
+    },
+    {
+     "ny": "8:30am",
+     "perth": "9:30pm",
+     "title": "Non-Farm Employment Change",
+     "impact": "High",
+     "forecast": "92K"
+    },
+    {
+     "ny": "8:30am",
+     "perth": "9:30pm",
+     "title": "Unemployment Rate",
+     "impact": "High",
+     "forecast": "4.1%"
+    },
+    {
+     "ny": "10:00am",
+     "perth": "11:00pm",
+     "title": "Prelim UoM Consumer Sentiment",
+     "impact": "Medium",
+     "forecast": "53.4"
+    },
+    {
+     "ny": "10:00am",
+     "perth": "11:00pm",
+     "title": "Prelim UoM Inflation Expectations",
+     "impact": "Medium",
+     "forecast": ""
+    }
+   ]
+  }
+ }
+}
