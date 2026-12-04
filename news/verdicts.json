@@ -1,30 +1,6 @@
 {
- "updated": "2026-12-03T21:33+00:00",
+ "updated": "2026-12-04T11:03+00:00",
  "days": {
-  "2026-11-19": {
-   "v": "CAUTION",
-   "short": "news before the open",
-   "reasons": [
-    "ORANGE Philly Fed Manufacturing Index at 8:30am NY (before the open): look at the reaction first. A big spike or big wicks = no trade today.",
-    "ORANGE Unemployment Claims at 8:30am NY (before the open): look at the reaction first. A big spike or big wicks = no trade today."
-   ],
-   "news": [
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "Philly Fed Manufacturing Index",
-     "impact": "Medium",
-     "forecast": "20.6"
-    },
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "Unemployment Claims",
-     "impact": "Medium",
-     "forecast": "198K"
-    }
-   ]
-  },
   "2026-11-20": {
    "v": "WAIT",
    "short": "wait till 10:30am NY",

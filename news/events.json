@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-11-19",
   "2026-11-20",
   "2026-11-22",
   "2026-11-23",
@@ -86,13 +85,6 @@
    "title": "Non-Farm Employment Change",
    "ts": 1796391000
   },
-  "Philly Fed Manufacturing Index|1795095000": {
-   "forecast": "20.6",
-   "impact": "Medium",
-   "previous": "20.9",
-   "title": "Philly Fed Manufacturing Index",
-   "ts": 1795095000
-  },
   "Prelim GDP Price Index q/q|1795613400": {
    "forecast": "2.3%",
    "impact": "Medium",
@@ -141,13 +133,6 @@
    "previous": "4.3%",
    "title": "Revised UoM Inflation Expectations",
    "ts": 1795186800
-  },
-  "Unemployment Claims|1795095000": {
-   "forecast": "198K",
-   "impact": "Medium",
-   "previous": "200K",
-   "title": "Unemployment Claims",
-   "ts": 1795095000
   },
   "Unemployment Rate|1796391000": {
    "forecast": "4.1%",
