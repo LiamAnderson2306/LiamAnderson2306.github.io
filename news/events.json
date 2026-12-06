@@ -11,7 +11,13 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-06",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11"
  ],
  "events": {
   "Average Hourly Earnings m/m|1796391000": {
@@ -35,12 +41,75 @@
    "title": "CB Consumer Confidence",
    "ts": 1795532400
   },
+  "CPI m/m|1796909400": {
+   "forecast": "-0.1%",
+   "impact": "High",
+   "previous": "0.4%",
+   "title": "CPI m/m",
+   "ts": 1796909400
+  },
+  "CPI y/y|1796909400": {
+   "forecast": "3.7%",
+   "impact": "High",
+   "previous": "3.7%",
+   "title": "CPI y/y",
+   "ts": 1796909400
+  },
+  "Core CPI m/m|1796909400": {
+   "forecast": "0.2%",
+   "impact": "High",
+   "previous": "0.3%",
+   "title": "Core CPI m/m",
+   "ts": 1796909400
+  },
+  "Core CPI y/y|1796909400": {
+   "forecast": "2.9%",
+   "impact": "High",
+   "previous": "2.6%",
+   "title": "Core CPI y/y",
+   "ts": 1796909400
+  },
   "Core PCE Price Index m/m|1795613400": {
    "forecast": "0.3%",
    "impact": "High",
    "previous": "0.3%",
    "title": "Core PCE Price Index m/m",
    "ts": 1795613400
+  },
+  "FOMC Economic Projections|1796842800": {
+   "forecast": "",
+   "impact": "High",
+   "previous": "",
+   "title": "FOMC Economic Projections",
+   "ts": 1796842800
+  },
+  "FOMC Member Waller Speaks|1797015600": {
+   "forecast": "",
+   "impact": "Medium",
+   "previous": "",
+   "title": "FOMC Member Waller Speaks",
+   "ts": 1797015600
+  },
+  "FOMC Press Conference|1796844600": {
+   "forecast": "",
+   "impact": "High",
+   "previous": "",
+   "title": "FOMC Press Conference",
+   "ts": 1796844600
+  },
+  "FOMC Statement|1796842800": {
+   "forecast": "",
+   "impact": "High",
+   "previous": "",
+   "title": "FOMC Statement",
+   "ts": 1796842800
+  },
+  "Federal Funds Rate|1796842800": {
+   "forecast": "4.25%",
+   "impact": "High",
+   "previous": "4.00%",
+   "title": "Federal Funds Rate",
+   "ts": 1796842800
   },
   "Flash Manufacturing PMI|1795445100": {
    "forecast": "54.5",

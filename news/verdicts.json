@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:15+00:00",
+ "updated": "2026-12-06T13:50+00:00",
  "days": {
   "2026-11-23": {
    "v": "WAIT",
@@ -186,6 +186,112 @@
      "ny": "10:00am",
      "perth": "11:00pm",
      "title": "Prelim UoM Inflation Expectations",
+     "impact": "Medium",
+     "forecast": ""
+    }
+   ]
+  },
+  "2026-12-07": {
+   "v": "OK",
+   "short": "no big US news",
+   "reasons": [
+    "No US red or orange news in your window."
+   ],
+   "news": []
+  },
+  "2026-12-08": {
+   "v": "OK",
+   "short": "no big US news",
+   "reasons": [
+    "No US red or orange news in your window."
+   ],
+   "news": []
+  },
+  "2026-12-09": {
+   "v": "NO TRADE",
+   "short": "Big-4 news",
+   "reasons": [
+    "Big-4 news: Federal Funds Rate, FOMC Economic Projections, FOMC Statement, FOMC Press Conference at 2:00pm NY. TJR: 'call it quits, live to trade another day'."
+   ],
+   "news": [
+    {
+     "ny": "2:00pm",
+     "perth": "3:00am",
+     "title": "Federal Funds Rate",
+     "impact": "High",
+     "forecast": "4.25%"
+    },
+    {
+     "ny": "2:00pm",
+     "perth": "3:00am",
+     "title": "FOMC Economic Projections",
+     "impact": "High",
+     "forecast": ""
+    },
+    {
+     "ny": "2:00pm",
+     "perth": "3:00am",
+     "title": "FOMC Statement",
+     "impact": "High",
+     "forecast": ""
+    },
+    {
+     "ny": "2:30pm",
+     "perth": "3:30am",
+     "title": "FOMC Press Conference",
+     "impact": "High",
+     "forecast": ""
+    }
+   ]
+  },
+  "2026-12-10": {
+   "v": "NO TRADE",
+   "short": "Big-4 news",
+   "reasons": [
+    "Big-4 news: Core CPI m/m, Core CPI y/y, CPI m/m, CPI y/y at 8:30am NY. TJR: 'call it quits, live to trade another day'."
+   ],
+   "news": [
+    {
+     "ny": "8:30am",
+     "perth": "9:30pm",
+     "title": "Core CPI m/m",
+     "impact": "High",
+     "forecast": "0.2%"
+    },
+    {
+     "ny": "8:30am",
+     "perth": "9:30pm",
+     "title": "Core CPI y/y",
+     "impact": "High",
+     "forecast": "2.9%"
+    },
+    {
+     "ny": "8:30am",
+     "perth": "9:30pm",
+     "title": "CPI m/m",
+     "impact": "High",
+     "forecast": "-0.1%"
+    },
+    {
+     "ny": "8:30am",
+     "perth": "9:30pm",
+     "title": "CPI y/y",
+     "impact": "High",
+     "forecast": "3.7%"
+    }
+   ]
+  },
+  "2026-12-11": {
+   "v": "OK",
+   "short": "no big US news",
+   "reasons": [
+    "No US red or orange news in your window."
+   ],
+   "news": [
+    {
+     "ny": "2:00pm",
+     "perth": "3:00am",
+     "title": "FOMC Member Waller Speaks",
      "impact": "Medium",
      "forecast": ""
     }
