@@ -1,37 +1,6 @@
 {
- "updated": "2026-12-05T03:39+00:00",
+ "updated": "2026-12-06T03:15+00:00",
  "days": {
-  "2026-11-20": {
-   "v": "WAIT",
-   "short": "wait till 10:30am NY",
-   "reasons": [
-    "ORANGE Revised UoM Consumer Sentiment at 10:00am NY (inside your window): hands off for 30 minutes. If it spikes the market, you're done for the day.",
-    "ORANGE Revised UoM Inflation Expectations at 10:00am NY (inside your window): hands off for 30 minutes. If it spikes the market, you're done for the day."
-   ],
-   "news": [
-    {
-     "ny": "10:00am",
-     "perth": "11:00pm",
-     "title": "Revised UoM Consumer Sentiment",
-     "impact": "Medium",
-     "forecast": "51.7"
-    },
-    {
-     "ny": "10:00am",
-     "perth": "11:00pm",
-     "title": "Revised UoM Inflation Expectations",
-     "impact": "Medium",
-     "forecast": ""
-    },
-    {
-     "ny": "12:00pm",
-     "perth": "1:00am",
-     "title": "President Trump Speaks",
-     "impact": "Medium",
-     "forecast": ""
-    }
-   ]
-  },
   "2026-11-23": {
    "v": "WAIT",
    "short": "wait till 10:15am NY",

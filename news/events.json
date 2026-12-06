@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-11-20",
   "2026-11-22",
   "2026-11-23",
   "2026-11-24",
@@ -112,27 +111,6 @@
    "previous": "4.3%",
    "title": "Prelim UoM Inflation Expectations",
    "ts": 1796396400
-  },
-  "President Trump Speaks|1795194000": {
-   "forecast": "",
-   "impact": "Medium",
-   "previous": "",
-   "title": "President Trump Speaks",
-   "ts": 1795194000
-  },
-  "Revised UoM Consumer Sentiment|1795186800": {
-   "forecast": "51.7",
-   "impact": "Medium",
-   "previous": "51.0",
-   "title": "Revised UoM Consumer Sentiment",
-   "ts": 1795186800
-  },
-  "Revised UoM Inflation Expectations|1795186800": {
-   "forecast": "",
-   "impact": "Medium",
-   "previous": "4.3%",
-   "title": "Revised UoM Inflation Expectations",
-   "ts": 1795186800
   },
   "Unemployment Rate|1796391000": {
    "forecast": "4.1%",
