@@ -18,7 +18,17 @@
 :root{--bg:#0b0d12;--panel:#141821;--panel2:#1b202b;--line:#2a3140;--text:#f3f5f9;--mute:#9aa3b5;--hot:#ff4d2e;--run:#19c6e6;--ok:#34d399;--warn:#fbbf24;--padB:0px;--safeT:env(safe-area-inset-top,0px);--safeB:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overscroll-behavior:none;-webkit-text-size-adjust:100%}
-body{overflow:hidden}
+body{overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+input,textarea{-webkit-user-select:text;user-select:text}
+.installcard{display:none;align-items:center;gap:12px;background:linear-gradient(135deg,#2a1410,#171b24);border:1px solid #5a2a1f;border-radius:16px;padding:12px;margin-bottom:18px;position:relative}
+.installcard img{width:46px;height:46px;border-radius:11px;flex:none}
+.installcard .ic-t{flex:1;min-width:0;font-size:13px;color:var(--mute);line-height:1.35}
+.installcard .ic-t b{display:block;color:var(--text);font-size:16px;margin-bottom:2px}
+.installcard .x{position:absolute;top:2px;right:4px;font-size:18px}
+.steps{list-style:none;padding:0;margin:4px 0 14px}
+.steps li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.4}
+.steps .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--hot);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}
+.steps svg{vertical-align:-4px}
 button,input,select{font:inherit;color:inherit}
 #map{position:fixed;inset:0;z-index:0;background:#dde2ea}
 .leaflet-bottom{bottom:var(--padB)}
@@ -196,6 +206,7 @@ h1.sup{font-size:34px;font-weight:900;letter-spacing:-1px;margin:0 0 4px}
 <!-- SIGN UP -->
 <section id="signup" class="screen solid">
   <div class="wrap">
+    <div class="installcard su"><img src="icon-192.png" alt=""><div class="ic-t"><b>Get the app</b><span class="ic-sub">Put Closing In on your home screen. It opens full-screen like a normal app.</span></div><button class="btn sm hot" data-install-go>Install</button><button class="x" data-install-x title="Not now">×</button></div>
     <h1 class="sup" id="suTitle">Create your player</h1>
     <p class="mute" style="margin:0 0 18px">Pick a name, an icon and a colour. Your friends see them on the map.</p>
     <div class="sup-prev"><div class="av lg" id="suAv"></div><div class="nm" id="suPrevName"></div></div>
@@ -216,6 +227,7 @@ h1.sup{font-size:34px;font-weight:900;letter-spacing:-1px;margin:0 0 4px}
   <div class="wrap">
     <div class="logo">Closing<br><span>In</span></div>
     <p class="tagline">Real-life tag on a real map. The zone keeps shrinking, and every few minutes the runners get pinged.</p>
+    <div class="installcard"><img src="icon-192.png" alt=""><div class="ic-t"><b>Get the app</b><span class="ic-sub">Put Closing In on your home screen. It opens full-screen like a normal app.</span></div><button class="btn sm hot" data-install-go>Install</button><button class="x" data-install-x title="Not now">×</button></div>
     <div class="pcard"><div class="av lg" id="hcAv"></div><div style="flex:1;min-width:0"><div class="nm" id="hcName"></div><div class="stt" id="hcSince"></div></div><button class="btn sm" id="hcEdit">Edit</button></div>
     <div class="statgrid" id="hcStats"></div>
     <button id="btnCreate" class="btn big hot">Create a game</button>
@@ -612,7 +624,7 @@ $('#tagN').onchange=e=>{Lob.cfg.taggers=+e.target.value;bumpState()};
 $('#btnRandom').onclick=()=>{const ids=Object.keys(Lob.players),n=Math.min(Lob.cfg.taggers||1,ids.length-1);const a=ids.slice();for(let i=a.length-1;i>0;i--){const j=crypto.getRandomValues(new Uint32Array(1))[0]%(i+1);[a[i],a[j]]=[a[j],a[i]]}
   ids.forEach(id=>Lob.players[id].role=a.indexOf(id)<n?'tagger':'runner');renderLobby();bumpState();const t=a.slice(0,n).map(id=>Lob.players[id].name).join(' & ');toast(t+(n>1?' are':' is')+' it!','hot')};
 $('#rules').addEventListener('change',e=>{const s=e.target.closest('select[data-rule]');if(!s||!isHost())return;const r=RULES.find(x=>x.k===s.dataset.rule);Lob.cfg[r.k]=r.opts[+s.value][0];bumpState()});
-$('#btnShare').onclick=async()=>{const url=location.origin+location.pathname+'?join='+Lob.code;const txt='Join my Closing In game! Code: '+Lob.code;
+$('#btnShare').onclick=async()=>{const url=location.origin+location.pathname+'?join='+Lob.code;const txt='Join my Closing In game! Code: '+Lob.code+'. Got the app? Open it and type the code. No app? Tap the link:';
   try{if(navigator.share){await navigator.share({title:'Closing In',text:txt,url});return}}catch(e){return}
   try{await navigator.clipboard.writeText(txt+' '+url);toast('Invite link copied')}catch(e){prompt('Send this link to your friends:',url)}};
 $('#btnLeave').onclick=()=>{if(confirm(isHost()?'Leave and close the room for everyone?':'Leave this room?'))leaveRoom()};
@@ -927,6 +939,39 @@ $('#btnRejoin').onclick=()=>{if(!needName())return;const s=Store.get('session',n
 const jc=(Q.get('join')||'').toUpperCase().replace(/[^A-Z0-9]/g,'');if(jc){$('#joinCode').value=jc;if(ME.name)$('#btnJoin').classList.add('hot')}
 renderHome();
 if(PROF)show('home');else openSignup(false);
+
+/* ---------------- install as an app ---------------- */
+const isStandalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const isAndroid=/android/i.test(navigator.userAgent);
+let installEvt=null;
+const SHARE_SVG='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>';
+function renderInstall(){
+  const show=!isStandalone()&&!Store.get('hideInstall',0)&&(installEvt||isIOS||isAndroid);
+  document.querySelectorAll('.installcard').forEach(el=>{el.style.display=show?'flex':'none';
+    const sub=el.querySelector('.ic-sub');if(sub&&el.classList.contains('su')&&isIOS)sub.textContent='Install it first, then sign up inside the app. iPhone keeps the app separate from Safari.'});
+}
+function installGuide(){
+  if(isIOS)modal(`<h2>Install on iPhone</h2><ol class="steps">
+    <li><span class="n">1</span><div>Tap the <b>Share</b> button ${SHARE_SVG} (bottom of Safari, or top-right in Chrome).</div></li>
+    <li><span class="n">2</span><div>Scroll down and tap <b>Add to Home Screen</b>.</div></li>
+    <li><span class="n">3</span><div>Tap <b>Add</b>, then open <b>Closing In</b> from your home screen.</div></li></ol>
+    <p>Sign up inside the app. Your player in the app is separate from the one in Safari.</p><button class="btn big hot" id="mOk">Got it</button>`);
+  else modal(`<h2>Install the app</h2><ol class="steps">
+    <li><span class="n">1</span><div>Tap the <b>⋮</b> menu at the top-right of your browser.</div></li>
+    <li><span class="n">2</span><div>Tap <b>Install app</b> or <b>Add to Home screen</b>.</div></li>
+    <li><span class="n">3</span><div>Open <b>Closing In</b> from your home screen.</div></li></ol><button class="btn big hot" id="mOk">Got it</button>`);
+  $('#mOk').onclick=closeModal;
+}
+document.addEventListener('click',async e=>{
+  if(e.target.closest('[data-install-x]')){Store.set('hideInstall',1);renderInstall();return}
+  if(!e.target.closest('[data-install-go]'))return;
+  if(installEvt){const ev=installEvt;installEvt=null;ev.prompt();try{await ev.userChoice}catch(x){}renderInstall()}else installGuide();
+});
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e;renderInstall()});
+window.addEventListener('appinstalled',()=>{installEvt=null;renderInstall();toast('Installed! Open Closing In from your home screen','run',5000)});
+renderInstall();
+if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){Net.wake();if(G&&!G.over&&CUR==='game')keepAwake(true)}});
 window.addEventListener('online',()=>Net.wake());
 if(SIM){const t=document.createElement('div');t.className='simtag';t.textContent='TEST MODE · tap map to move';document.body.appendChild(t)}
