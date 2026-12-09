@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-11-24",
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
@@ -31,13 +30,6 @@
    "previous": "",
    "title": "Bank Holiday",
    "ts": 1795698000
-  },
-  "CB Consumer Confidence|1795532400": {
-   "forecast": "92.4",
-   "impact": "Medium",
-   "previous": "91.7",
-   "title": "CB Consumer Confidence",
-   "ts": 1795532400
   },
   "CPI m/m|1796909400": {
    "forecast": "-0.1%",
@@ -164,6 +156,13 @@
    "previous": "4.3%",
    "title": "Prelim UoM Inflation Expectations",
    "ts": 1796396400
+  },
+  "Treasury Sec Bessent Speaks|1796740200": {
+   "forecast": "",
+   "impact": "Medium",
+   "previous": "",
+   "title": "Treasury Sec Bessent Speaks",
+   "ts": 1796740200
   },
   "Unemployment Rate|1796391000": {
    "forecast": "4.1%",

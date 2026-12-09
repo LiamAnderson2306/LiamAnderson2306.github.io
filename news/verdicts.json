@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-08T07:42+00:00",
+ "updated": "2026-12-09T06:45+00:00",
  "days": {
-  "2026-11-24": {
-   "v": "WAIT",
-   "short": "wait till 10:30am NY",
-   "reasons": [
-    "ORANGE CB Consumer Confidence at 10:00am NY (inside your window): hands off for 30 minutes. If it spikes the market, you're done for the day."
-   ],
-   "news": [
-    {
-     "ny": "10:00am",
-     "perth": "11:00pm",
-     "title": "CB Consumer Confidence",
-     "impact": "Medium",
-     "forecast": "92.4"
-    }
-   ]
-  },
   "2026-11-25": {
    "v": "CAUTION",
    "short": "holiday next",
@@ -176,12 +160,20 @@
    "news": []
   },
   "2026-12-08": {
-   "v": "OK",
-   "short": "no big US news",
+   "v": "WAIT",
+   "short": "wait till 10:00am NY",
    "reasons": [
-    "No US red or orange news in your window."
+    "ORANGE Treasury Sec Bessent Speaks at 9:30am NY (inside your window): hands off for 30 minutes. If it spikes the market, you're done for the day."
    ],
-   "news": []
+   "news": [
+    {
+     "ny": "9:30am",
+     "perth": "10:30pm",
+     "title": "Treasury Sec Bessent Speaks",
+     "impact": "Medium",
+     "forecast": ""
+    }
+   ]
   },
   "2026-12-09": {
    "v": "NO TRADE",
