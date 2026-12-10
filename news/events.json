@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-11-25",
   "2026-11-26",
   "2026-11-27",
   "2026-11-29",
@@ -58,13 +57,6 @@
    "previous": "2.6%",
    "title": "Core CPI y/y",
    "ts": 1796909400
-  },
-  "Core PCE Price Index m/m|1795613400": {
-   "forecast": "0.3%",
-   "impact": "High",
-   "previous": "0.3%",
-   "title": "Core PCE Price Index m/m",
-   "ts": 1795613400
   },
   "FOMC Economic Projections|1796842800": {
    "forecast": "",
@@ -128,20 +120,6 @@
    "previous": "165K",
    "title": "Non-Farm Employment Change",
    "ts": 1796391000
-  },
-  "Prelim GDP Price Index q/q|1795613400": {
-   "forecast": "2.3%",
-   "impact": "Medium",
-   "previous": "2.3%",
-   "title": "Prelim GDP Price Index q/q",
-   "ts": 1795613400
-  },
-  "Prelim GDP q/q|1795613400": {
-   "forecast": "3.5%",
-   "impact": "High",
-   "previous": "3.4%",
-   "title": "Prelim GDP q/q",
-   "ts": 1795613400
   },
   "Prelim UoM Consumer Sentiment|1796396400": {
    "forecast": "53.4",

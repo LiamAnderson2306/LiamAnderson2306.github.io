@@ -1,40 +1,6 @@
 {
- "updated": "2026-12-09T06:45+00:00",
+ "updated": "2026-12-10T10:24+00:00",
  "days": {
-  "2026-11-25": {
-   "v": "CAUTION",
-   "short": "holiday next",
-   "reasons": [
-    "US holiday next trading day: low volume, choppy. TJR uses half size, so half risk or skip.",
-    "RED Core PCE Price Index m/m at 8:30am NY (before the open): look at the reaction first. A big spike or big wicks = no trade today.",
-    "ORANGE Prelim GDP Price Index q/q at 8:30am NY (before the open): look at the reaction first. A big spike or big wicks = no trade today.",
-    "RED Prelim GDP q/q at 8:30am NY (before the open): look at the reaction first. A big spike or big wicks = no trade today.",
-    "2 red folders today: lower-probability day, A+ setups only."
-   ],
-   "news": [
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "Core PCE Price Index m/m",
-     "impact": "High",
-     "forecast": "0.3%"
-    },
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "Prelim GDP Price Index q/q",
-     "impact": "Medium",
-     "forecast": "2.3%"
-    },
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "Prelim GDP q/q",
-     "impact": "High",
-     "forecast": "3.5%"
-    }
-   ]
-  },
   "2026-11-26": {
    "v": "NO TRADE",
    "short": "US stock market holiday",
