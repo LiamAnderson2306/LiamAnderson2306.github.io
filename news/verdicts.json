@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-10T10:24+00:00",
+ "updated": "2026-12-11T11:34+00:00",
  "days": {
-  "2026-11-26": {
-   "v": "NO TRADE",
-   "short": "US stock market holiday",
-   "reasons": [
-    "US stock market holiday: the NYSE is closed."
-   ],
-   "news": []
-  },
   "2026-11-27": {
    "v": "CAUTION",
    "short": "half day",

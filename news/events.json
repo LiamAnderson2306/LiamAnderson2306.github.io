@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-11-26",
   "2026-11-27",
   "2026-11-29",
   "2026-11-30",
@@ -22,13 +21,6 @@
    "previous": "0.4%",
    "title": "Average Hourly Earnings m/m",
    "ts": 1796391000
-  },
-  "Bank Holiday|1795698000": {
-   "forecast": "",
-   "impact": "Holiday",
-   "previous": "",
-   "title": "Bank Holiday",
-   "ts": 1795698000
   },
   "CPI m/m|1796909400": {
    "forecast": "-0.1%",
