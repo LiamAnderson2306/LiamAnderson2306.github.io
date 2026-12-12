@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-11T11:34+00:00",
+ "updated": "2026-12-12T11:51+00:00",
  "days": {
-  "2026-11-27": {
-   "v": "CAUTION",
-   "short": "half day",
-   "reasons": [
-    "Half day: the market closes at 1pm NY. Thin and odd, so reduce risk or skip."
-   ],
-   "news": []
-  },
   "2026-11-30": {
    "v": "OK",
    "short": "no big US news",
