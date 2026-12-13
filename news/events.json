@@ -11,7 +11,13 @@
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
-  "2026-12-11"
+  "2026-12-11",
+  "2026-12-13",
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18"
  ],
  "events": {
   "Average Hourly Earnings m/m|1796391000": {
@@ -48,6 +54,20 @@
    "previous": "2.6%",
    "title": "Core CPI y/y",
    "ts": 1796909400
+  },
+  "Core PPI m/m|1797341400": {
+   "forecast": "0.2%",
+   "impact": "High",
+   "previous": "0.3%",
+   "title": "Core PPI m/m",
+   "ts": 1797341400
+  },
+  "Core Retail Sales m/m|1797427800": {
+   "forecast": "-0.1%",
+   "impact": "High",
+   "previous": "0.6%",
+   "title": "Core Retail Sales m/m",
+   "ts": 1797427800
   },
   "FOMC Economic Projections|1796842800": {
    "forecast": "",
@@ -112,6 +132,20 @@
    "title": "Non-Farm Employment Change",
    "ts": 1796391000
   },
+  "PPI m/m|1797341400": {
+   "forecast": "-0.2%",
+   "impact": "High",
+   "previous": "0.3%",
+   "title": "PPI m/m",
+   "ts": 1797341400
+  },
+  "Philly Fed Manufacturing Index|1797514200": {
+   "forecast": "11.8",
+   "impact": "Medium",
+   "previous": "6.3",
+   "title": "Philly Fed Manufacturing Index",
+   "ts": 1797514200
+  },
   "Prelim UoM Consumer Sentiment|1796396400": {
    "forecast": "53.4",
    "impact": "Medium",
@@ -125,6 +159,27 @@
    "previous": "4.3%",
    "title": "Prelim UoM Inflation Expectations",
    "ts": 1796396400
+  },
+  "Retail Sales m/m|1797427800": {
+   "forecast": "0.0%",
+   "impact": "High",
+   "previous": "0.2%",
+   "title": "Retail Sales m/m",
+   "ts": 1797427800
+  },
+  "Revised UoM Consumer Sentiment|1797606000": {
+   "forecast": "55.8",
+   "impact": "Medium",
+   "previous": "55.7",
+   "title": "Revised UoM Consumer Sentiment",
+   "ts": 1797606000
+  },
+  "Revised UoM Inflation Expectations|1797606000": {
+   "forecast": "",
+   "impact": "Medium",
+   "previous": "3.5%",
+   "title": "Revised UoM Inflation Expectations",
+   "ts": 1797606000
   },
   "Treasury Sec Bessent Speaks|1796740200": {
    "forecast": "",
