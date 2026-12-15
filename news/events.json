@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-11-30",
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
@@ -132,14 +131,14 @@
    "ts": 1796391000
   },
   "PPI m/m|1797341400": {
-   "forecast": "-0.2%",
+   "forecast": "-0.1%",
    "impact": "High",
    "previous": "0.3%",
    "title": "PPI m/m",
    "ts": 1797341400
   },
   "Philly Fed Manufacturing Index|1797514200": {
-   "forecast": "11.8",
+   "forecast": "12.3",
    "impact": "Medium",
    "previous": "6.3",
    "title": "Philly Fed Manufacturing Index",

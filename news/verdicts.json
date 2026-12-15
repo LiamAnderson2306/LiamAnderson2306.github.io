@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-14T09:59+00:00",
+ "updated": "2026-12-15T16:01+00:00",
  "days": {
-  "2026-11-30": {
-   "v": "OK",
-   "short": "no big US news",
-   "reasons": [
-    "No US red or orange news in your window."
-   ],
-   "news": []
-  },
   "2026-12-01": {
    "v": "WAIT",
    "short": "wait till 10:30am NY",
@@ -242,7 +234,7 @@
      "perth": "9:30pm",
      "title": "PPI m/m",
      "impact": "High",
-     "forecast": "-0.2%"
+     "forecast": "-0.1%"
     }
    ]
   },
@@ -283,7 +275,7 @@
      "perth": "9:30pm",
      "title": "Philly Fed Manufacturing Index",
      "impact": "Medium",
-     "forecast": "11.8"
+     "forecast": "12.3"
     }
    ]
   },
