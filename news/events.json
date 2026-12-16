@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-12-01",
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
@@ -102,26 +101,12 @@
    "title": "Federal Funds Rate",
    "ts": 1796842800
   },
-  "ISM Manufacturing PMI|1796137200": {
-   "forecast": "55.0",
-   "impact": "Medium",
-   "previous": "55.5",
-   "title": "ISM Manufacturing PMI",
-   "ts": 1796137200
-  },
   "ISM Services PMI|1796310000": {
    "forecast": "54.6",
    "impact": "Medium",
    "previous": "54.5",
    "title": "ISM Services PMI",
    "ts": 1796310000
-  },
-  "JOLTS Job Openings|1796137200": {
-   "forecast": "7.44M",
-   "impact": "Medium",
-   "previous": "7.52M",
-   "title": "JOLTS Job Openings",
-   "ts": 1796137200
   },
   "Non-Farm Employment Change|1796391000": {
    "forecast": "92K",

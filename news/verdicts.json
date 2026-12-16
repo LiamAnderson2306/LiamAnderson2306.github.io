@@ -1,30 +1,6 @@
 {
- "updated": "2026-12-15T16:01+00:00",
+ "updated": "2026-12-16T09:50+00:00",
  "days": {
-  "2026-12-01": {
-   "v": "WAIT",
-   "short": "wait till 10:30am NY",
-   "reasons": [
-    "ORANGE ISM Manufacturing PMI at 10:00am NY (inside your window): hands off for 30 minutes. If it spikes the market, you're done for the day.",
-    "ORANGE JOLTS Job Openings at 10:00am NY (inside your window): hands off for 30 minutes. If it spikes the market, you're done for the day."
-   ],
-   "news": [
-    {
-     "ny": "10:00am",
-     "perth": "11:00pm",
-     "title": "ISM Manufacturing PMI",
-     "impact": "Medium",
-     "forecast": "55.0"
-    },
-    {
-     "ny": "10:00am",
-     "perth": "11:00pm",
-     "title": "JOLTS Job Openings",
-     "impact": "Medium",
-     "forecast": "7.44M"
-    }
-   ]
-  },
   "2026-12-02": {
    "v": "OK",
    "short": "no big US news",
