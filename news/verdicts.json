@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-17T02:25+00:00",
+ "updated": "2026-12-18T01:29+00:00",
  "days": {
-  "2026-12-02": {
-   "v": "OK",
-   "short": "no big US news",
-   "reasons": [
-    "No US red or orange news in your window."
-   ],
-   "news": []
-  },
   "2026-12-03": {
    "v": "WAIT",
    "short": "wait till 10:30am NY",
