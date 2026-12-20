@@ -1,50 +1,6 @@
 {
- "updated": "2026-12-19T01:17+00:00",
+ "updated": "2026-12-20T00:57+00:00",
  "days": {
-  "2026-12-04": {
-   "v": "NO TRADE",
-   "short": "Big-4 news",
-   "reasons": [
-    "Big-4 news: Non-Farm Employment Change at 8:30am NY. TJR: 'call it quits, live to trade another day'."
-   ],
-   "news": [
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "Average Hourly Earnings m/m",
-     "impact": "High",
-     "forecast": "0.3%"
-    },
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "Non-Farm Employment Change",
-     "impact": "High",
-     "forecast": "92K"
-    },
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "Unemployment Rate",
-     "impact": "High",
-     "forecast": "4.1%"
-    },
-    {
-     "ny": "10:00am",
-     "perth": "11:00pm",
-     "title": "Prelim UoM Consumer Sentiment",
-     "impact": "Medium",
-     "forecast": "53.4"
-    },
-    {
-     "ny": "10:00am",
-     "perth": "11:00pm",
-     "title": "Prelim UoM Inflation Expectations",
-     "impact": "Medium",
-     "forecast": ""
-    }
-   ]
-  },
   "2026-12-07": {
    "v": "OK",
    "short": "no big US news",
