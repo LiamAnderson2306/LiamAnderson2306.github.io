@@ -11,9 +11,29 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-20",
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25"
  ],
  "events": {
+  "Bank Holiday|1798203600": {
+   "forecast": "",
+   "impact": "Holiday",
+   "previous": "",
+   "title": "Bank Holiday",
+   "ts": 1798203600
+  },
+  "CB Consumer Confidence|1797951600": {
+   "forecast": "101.6",
+   "impact": "Medium",
+   "previous": "103.3",
+   "title": "CB Consumer Confidence",
+   "ts": 1797951600
+  },
   "CPI m/m|1796909400": {
    "forecast": "-0.1%",
    "impact": "High",
@@ -41,6 +61,13 @@
    "previous": "2.6%",
    "title": "Core CPI y/y",
    "ts": 1796909400
+  },
+  "Core PCE Price Index m/m|1798032600": {
+   "forecast": "0.2%",
+   "impact": "High",
+   "previous": "0.3%",
+   "title": "Core PCE Price Index m/m",
+   "ts": 1798032600
   },
   "Core PPI m/m|1797341400": {
    "forecast": "0.2%",
@@ -90,6 +117,20 @@
    "previous": "4.00%",
    "title": "Federal Funds Rate",
    "ts": 1796842800
+  },
+  "Final GDP Price Index q/q|1798032600": {
+   "forecast": "1.9%",
+   "impact": "Medium",
+   "previous": "1.9%",
+   "title": "Final GDP Price Index q/q",
+   "ts": 1798032600
+  },
+  "Final GDP q/q|1798032600": {
+   "forecast": "4.3%",
+   "impact": "High",
+   "previous": "4.3%",
+   "title": "Final GDP q/q",
+   "ts": 1798032600
   },
   "PPI m/m|1797341400": {
    "forecast": "-0.1%",

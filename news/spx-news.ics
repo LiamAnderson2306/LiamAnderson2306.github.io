@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:day-2026-12-07@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:✅ TJR: OK (no big US news)
@@ -22,7 +22,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-12-08@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:⏳ TJR: WAIT (wait till 10:00am NY)
@@ -35,7 +35,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-12-09@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🚫 TJR: NO TRADE (Big-4 news)
@@ -48,7 +48,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-12-10@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🚫 TJR: NO TRADE (Big-4 news)
@@ -60,7 +60,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-12-11@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:✅ TJR: OK (no big US news)
@@ -71,7 +71,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-12-14@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:✅ TJR: OK (no big US news)
@@ -82,7 +82,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-12-15@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:🚫 TJR: NO TRADE (Big-4 news)
@@ -94,7 +94,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-12-16@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:⚠️ TJR: CAUTION (news before the open)
@@ -109,7 +109,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-12-17@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:⚠️ TJR: CAUTION (news before the open)
@@ -122,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:day-2026-12-18@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:⏳ TJR: WAIT (wait till 10:30am NY)
@@ -136,8 +136,73 @@ DESCRIPTION:TJR verdict for Friday 18 December: WAIT\n- ORANGE Revised UoM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:day-2026-12-21@liamanderson2306.github.io
+DTSTAMP:20261220T102004Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:✅ TJR: OK (no big US news)
+DESCRIPTION:TJR verdict for Monday 21 December: OK\n- No US red or orange n
+ ews in your window.\n\nYour window: 9:30-11:00am New York = 10:30pm-12:00a
+ m Perth.\nMore: https://liamanderson2306.github.io/news/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:day-2026-12-22@liamanderson2306.github.io
+DTSTAMP:20261220T102004Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:⏳ TJR: WAIT (wait till 10:30am NY)
+DESCRIPTION:TJR verdict for Tuesday 22 December: WAIT\n- ORANGE CB Consumer
+  Confidence at 10:00am NY (inside your window): hands off for 30 minutes. 
+ If it spikes the market\, you're done for the day.\n\nYour window: 9:30-11
+ :00am New York = 10:30pm-12:00am Perth.\nMore: https://liamanderson2306.gi
+ thub.io/news/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:day-2026-12-23@liamanderson2306.github.io
+DTSTAMP:20261220T102004Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:⚠️ TJR: CAUTION (news before the open)
+DESCRIPTION:TJR verdict for Wednesday 23 December: CAUTION\n- RED Core PCE 
+ Price Index m/m at 8:30am NY (before the open): look at the reaction first
+ . A big spike or big wicks = no trade today.\n- RED Final GDP q/q at 8:30a
+ m NY (before the open): look at the reaction first. A big spike or big wic
+ ks = no trade today.\n- ORANGE Final GDP Price Index q/q at 8:30am NY (bef
+ ore the open): look at the reaction first. A big spike or big wicks = no t
+ rade today.\n- 2 red folders today: lower-probability day\, A+ setups only
+ .\n\nYour window: 9:30-11:00am New York = 10:30pm-12:00am Perth.\nMore: ht
+ tps://liamanderson2306.github.io/news/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:day-2026-12-24@liamanderson2306.github.io
+DTSTAMP:20261220T102004Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:⚠️ TJR: CAUTION (holiday next)
+DESCRIPTION:TJR verdict for Thursday 24 December: CAUTION\n- Half day: the 
+ market closes at 1pm NY. Thin and odd\, so reduce risk or skip.\n- US holi
+ day next trading day: low volume\, choppy. TJR uses half size\, so half ri
+ sk or skip.\n\nYour window: 9:30-11:00am New York = 10:30pm-12:00am Perth.
+ \nMore: https://liamanderson2306.github.io/news/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:day-2026-12-25@liamanderson2306.github.io
+DTSTAMP:20261220T102004Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:🚫 TJR: NO TRADE (US stock market holiday)
+DESCRIPTION:TJR verdict for Friday 25 December: NO TRADE\n- US stock market
+  holiday: the NYSE is closed.\n\nYour window: 9:30-11:00am New York = 10:3
+ 0pm-12:00am Perth.\nMore: https://liamanderson2306.github.io/news/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:345cc5099281b8aa@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART:20261208T143000Z
 DTEND:20261208T151500Z
 SUMMARY:🟠 Treasury Sec Bessent Speaks (9:30am NY)
@@ -151,7 +216,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fd8927ec906c8dd3@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART:20261209T190000Z
 DTEND:20261209T193000Z
 SUMMARY:🔴 FOMC Economic Projections + 2 more (2:00pm NY)
@@ -173,7 +238,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bc726b01e77d7c25@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART:20261209T193000Z
 DTEND:20261209T201500Z
 SUMMARY:🔴 FOMC Press Conference (2:30pm NY)
@@ -194,7 +259,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d79e1d72fc01fffe@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART:20261210T133000Z
 DTEND:20261210T134500Z
 SUMMARY:🔴 CPI m/m + 3 more (8:30am NY)
@@ -219,7 +284,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:86721ffb40751f8e@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART:20261211T190000Z
 DTEND:20261211T194500Z
 SUMMARY:🟠 FOMC Member Waller Speaks (2:00pm NY)
@@ -236,7 +301,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:df7521fa56b09eb6@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART:20261215T133000Z
 DTEND:20261215T134500Z
 SUMMARY:🔴 Core PPI m/m + 1 more (8:30am NY)
@@ -258,7 +323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f2085ad14b688779@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART:20261216T133000Z
 DTEND:20261216T134500Z
 SUMMARY:🔴 Core Retail Sales m/m + 1 more (8:30am NY)
@@ -281,7 +346,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2da6d97daa9e0376@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART:20261217T133000Z
 DTEND:20261217T134500Z
 SUMMARY:🟠 Philly Fed Manufacturing Index (8:30am NY)
@@ -298,7 +363,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c04482c061ecdde8@liamanderson2306.github.io
-DTSTAMP:20261220T005741Z
+DTSTAMP:20261220T102004Z
 DTSTART:20261218T150000Z
 DTEND:20261218T151500Z
 SUMMARY:🟠 Revised UoM Consumer Sentiment + 1 more (10:00am NY)
@@ -313,5 +378,46 @@ DESCRIPTION:ORANGE news at 10:00am New York.\n\n- Revised UoM Consumer Sent
  ion on YouTube: https://www.youtube.com/@CNBCtelevision
 URL:https://www.forexfactory.com/calendar
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:64e5449c57f10e12@liamanderson2306.github.io
+DTSTAMP:20261220T102004Z
+DTSTART:20261222T150000Z
+DTEND:20261222T151500Z
+SUMMARY:🟠 CB Consumer Confidence (10:00am NY)
+DESCRIPTION:ORANGE news at 10:00am New York.\n\n- CB Consumer Confidence: f
+ orecast 101.6\, previous 103.3\n\nHistory (S&P 2018-2026): the first 5 min
+ utes usually swing 0.147%\, about 1.3x a normal 5 minutes.\n- If weaker th
+ an forecast: S&P lower 15 min later in 64% of 47 (LEANING)\n(PROVEN means 
+ more likely\, not certain.)\n\nTJR today: WAIT (wait till 10:30am NY).\n\n
+ Where to watch:\n- The numbers as they come out: Forex Factory calendar: h
+ ttps://www.forexfactory.com/calendar\n- The market reaction: CNBC Televisi
+ on on YouTube: https://www.youtube.com/@CNBCtelevision
+URL:https://www.forexfactory.com/calendar
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:96c591a74b6e0264@liamanderson2306.github.io
+DTSTAMP:20261220T102004Z
+DTSTART:20261223T133000Z
+DTEND:20261223T134500Z
+SUMMARY:🔴 Core PCE Price Index m/m + 2 more (8:30am NY)
+DESCRIPTION:RED news at 8:30am New York.\n\n- Core PCE Price Index m/m: for
+ ecast 0.2%\, previous 0.3%\n- Final GDP q/q: forecast 4.3%\, previous 4.3%
+ \n- Final GDP Price Index q/q: forecast 1.9%\, previous 1.9%\n\nHistory (S
+ &P 2018-2026): the first 5 minutes usually swing 0.157%\, about 2.7x a nor
+ mal 5 minutes.\n- No reliable direction: expect a big move\, not a known d
+ irection.\n(PROVEN means more likely\, not certain.)\n\nTJR today: CAUTION
+  (news before the open).\n\nWhere to watch:\n- The numbers as they come ou
+ t: Forex Factory calendar: https://www.forexfactory.com/calendar\n- The ma
+ rket reaction: CNBC Television on YouTube: https://www.youtube.com/@CNBCte
+ levision
+URL:https://www.forexfactory.com/calendar
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Core PCE Price Index m/m + 2 more in 15 minutes
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 END:VCALENDAR
