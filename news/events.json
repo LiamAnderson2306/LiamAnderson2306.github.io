@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-12-08",
   "2026-12-09",
   "2026-12-10",
   "2026-12-11",
@@ -164,13 +163,6 @@
    "previous": "3.5%",
    "title": "Revised UoM Inflation Expectations",
    "ts": 1797606000
-  },
-  "Treasury Sec Bessent Speaks|1796740200": {
-   "forecast": "",
-   "impact": "Medium",
-   "previous": "",
-   "title": "Treasury Sec Bessent Speaks",
-   "ts": 1796740200
   }
  }
 }

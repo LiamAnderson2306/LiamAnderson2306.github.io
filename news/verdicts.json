@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-23T02:20+00:00",
+ "updated": "2026-12-24T02:38+00:00",
  "days": {
-  "2026-12-08": {
-   "v": "WAIT",
-   "short": "wait till 10:00am NY",
-   "reasons": [
-    "ORANGE Treasury Sec Bessent Speaks at 9:30am NY (inside your window): hands off for 30 minutes. If it spikes the market, you're done for the day."
-   ],
-   "news": [
-    {
-     "ny": "9:30am",
-     "perth": "10:30pm",
-     "title": "Treasury Sec Bessent Speaks",
-     "impact": "Medium",
-     "forecast": ""
-    }
-   ]
-  },
   "2026-12-09": {
    "v": "NO TRADE",
    "short": "Big-4 news",
