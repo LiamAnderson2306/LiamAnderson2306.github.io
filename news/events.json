@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-12-09",
   "2026-12-10",
   "2026-12-11",
   "2026-12-13",
@@ -80,40 +79,12 @@
    "title": "Core Retail Sales m/m",
    "ts": 1797427800
   },
-  "FOMC Economic Projections|1796842800": {
-   "forecast": "",
-   "impact": "High",
-   "previous": "",
-   "title": "FOMC Economic Projections",
-   "ts": 1796842800
-  },
   "FOMC Member Waller Speaks|1797015600": {
    "forecast": "",
    "impact": "Medium",
    "previous": "",
    "title": "FOMC Member Waller Speaks",
    "ts": 1797015600
-  },
-  "FOMC Press Conference|1796844600": {
-   "forecast": "",
-   "impact": "High",
-   "previous": "",
-   "title": "FOMC Press Conference",
-   "ts": 1796844600
-  },
-  "FOMC Statement|1796842800": {
-   "forecast": "",
-   "impact": "High",
-   "previous": "",
-   "title": "FOMC Statement",
-   "ts": 1796842800
-  },
-  "Federal Funds Rate|1796842800": {
-   "forecast": "4.25%",
-   "impact": "High",
-   "previous": "4.00%",
-   "title": "Federal Funds Rate",
-   "ts": 1796842800
   },
   "Final GDP Price Index q/q|1798032600": {
    "forecast": "1.9%",

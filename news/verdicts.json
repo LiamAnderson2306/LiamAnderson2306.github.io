@@ -1,43 +1,6 @@
 {
- "updated": "2026-12-24T02:38+00:00",
+ "updated": "2026-12-25T02:34+00:00",
  "days": {
-  "2026-12-09": {
-   "v": "NO TRADE",
-   "short": "Big-4 news",
-   "reasons": [
-    "Big-4 news: FOMC Economic Projections, FOMC Statement, Federal Funds Rate, FOMC Press Conference at 2:00pm NY. TJR: 'call it quits, live to trade another day'."
-   ],
-   "news": [
-    {
-     "ny": "2:00pm",
-     "perth": "3:00am",
-     "title": "FOMC Economic Projections",
-     "impact": "High",
-     "forecast": ""
-    },
-    {
-     "ny": "2:00pm",
-     "perth": "3:00am",
-     "title": "FOMC Statement",
-     "impact": "High",
-     "forecast": ""
-    },
-    {
-     "ny": "2:00pm",
-     "perth": "3:00am",
-     "title": "Federal Funds Rate",
-     "impact": "High",
-     "forecast": "4.25%"
-    },
-    {
-     "ny": "2:30pm",
-     "perth": "3:30am",
-     "title": "FOMC Press Conference",
-     "impact": "High",
-     "forecast": ""
-    }
-   ]
-  },
   "2026-12-10": {
    "v": "NO TRADE",
    "short": "Big-4 news",
