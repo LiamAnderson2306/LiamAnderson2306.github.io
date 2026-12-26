@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-12-10",
   "2026-12-11",
   "2026-12-13",
   "2026-12-14",
@@ -29,34 +28,6 @@
    "previous": "103.3",
    "title": "CB Consumer Confidence",
    "ts": 1797951600
-  },
-  "CPI m/m|1796909400": {
-   "forecast": "-0.1%",
-   "impact": "High",
-   "previous": "0.4%",
-   "title": "CPI m/m",
-   "ts": 1796909400
-  },
-  "CPI y/y|1796909400": {
-   "forecast": "3.7%",
-   "impact": "High",
-   "previous": "3.7%",
-   "title": "CPI y/y",
-   "ts": 1796909400
-  },
-  "Core CPI m/m|1796909400": {
-   "forecast": "0.2%",
-   "impact": "High",
-   "previous": "0.3%",
-   "title": "Core CPI m/m",
-   "ts": 1796909400
-  },
-  "Core CPI y/y|1796909400": {
-   "forecast": "2.9%",
-   "impact": "High",
-   "previous": "2.6%",
-   "title": "Core CPI y/y",
-   "ts": 1796909400
   },
   "Core PCE Price Index m/m|1798032600": {
    "forecast": "0.2%",

@@ -1,43 +1,6 @@
 {
- "updated": "2026-12-25T02:34+00:00",
+ "updated": "2026-12-26T02:20+00:00",
  "days": {
-  "2026-12-10": {
-   "v": "NO TRADE",
-   "short": "Big-4 news",
-   "reasons": [
-    "Big-4 news: CPI m/m, CPI y/y, Core CPI m/m, Core CPI y/y at 8:30am NY. TJR: 'call it quits, live to trade another day'."
-   ],
-   "news": [
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "CPI m/m",
-     "impact": "High",
-     "forecast": "-0.1%"
-    },
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "CPI y/y",
-     "impact": "High",
-     "forecast": "3.7%"
-    },
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "Core CPI m/m",
-     "impact": "High",
-     "forecast": "0.2%"
-    },
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "Core CPI y/y",
-     "impact": "High",
-     "forecast": "2.9%"
-    }
-   ]
-  },
   "2026-12-11": {
    "v": "OK",
    "short": "no big US news",
