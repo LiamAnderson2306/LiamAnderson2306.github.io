@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-26T02:20+00:00",
+ "updated": "2026-12-27T01:29+00:00",
  "days": {
-  "2026-12-11": {
-   "v": "OK",
-   "short": "no big US news",
-   "reasons": [
-    "No US red or orange news in your window."
-   ],
-   "news": [
-    {
-     "ny": "2:00pm",
-     "perth": "3:00am",
-     "title": "FOMC Member Waller Speaks",
-     "impact": "Medium",
-     "forecast": ""
-    }
-   ]
-  },
   "2026-12-14": {
    "v": "OK",
    "short": "no big US news",
