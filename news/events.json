@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-12-13",
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
@@ -96,6 +95,13 @@
    "previous": "6.3",
    "title": "Philly Fed Manufacturing Index",
    "ts": 1797514200
+  },
+  "President Trump Speaks|1798468200": {
+   "forecast": "",
+   "impact": "Medium",
+   "previous": "",
+   "title": "President Trump Speaks",
+   "ts": 1798468200
   },
   "Retail Sales m/m|1797427800": {
    "forecast": "0.0%",

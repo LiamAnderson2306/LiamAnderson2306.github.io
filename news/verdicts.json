@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:09+00:00",
+ "updated": "2026-12-29T04:13+00:00",
  "days": {
   "2026-12-14": {
    "v": "OK",
@@ -172,12 +172,20 @@
    "news": []
   },
   "2026-12-28": {
-   "v": "OK",
-   "short": "no big US news",
+   "v": "WAIT",
+   "short": "wait till 10:00am NY",
    "reasons": [
-    "No US red or orange news in your window."
+    "ORANGE President Trump Speaks at 9:30am NY (inside your window): hands off for 30 minutes. If it spikes the market, you're done for the day."
    ],
-   "news": []
+   "news": [
+    {
+     "ny": "9:30am",
+     "perth": "10:30pm",
+     "title": "President Trump Speaks",
+     "impact": "Medium",
+     "forecast": ""
+    }
+   ]
   },
   "2026-12-29": {
    "v": "OK",
