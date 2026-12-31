@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-12-15",
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
@@ -46,13 +45,6 @@
    "title": "Core PCE Price Index m/m",
    "ts": 1798032600
   },
-  "Core PPI m/m|1797341400": {
-   "forecast": "0.2%",
-   "impact": "High",
-   "previous": "0.3%",
-   "title": "Core PPI m/m",
-   "ts": 1797341400
-  },
   "Core Retail Sales m/m|1797427800": {
    "forecast": "-0.1%",
    "impact": "High",
@@ -80,13 +72,6 @@
    "previous": "4.3%",
    "title": "Final GDP q/q",
    "ts": 1798032600
-  },
-  "PPI m/m|1797341400": {
-   "forecast": "-0.1%",
-   "impact": "High",
-   "previous": "0.3%",
-   "title": "PPI m/m",
-   "ts": 1797341400
   },
   "Philly Fed Manufacturing Index|1797514200": {
    "forecast": "12.3",

@@ -1,29 +1,6 @@
 {
- "updated": "2026-12-30T02:41+00:00",
+ "updated": "2026-12-31T02:42+00:00",
  "days": {
-  "2026-12-15": {
-   "v": "NO TRADE",
-   "short": "Big-4 news",
-   "reasons": [
-    "Big-4 news: Core PPI m/m, PPI m/m at 8:30am NY. TJR: 'call it quits, live to trade another day'."
-   ],
-   "news": [
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "Core PPI m/m",
-     "impact": "High",
-     "forecast": "0.2%"
-    },
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "PPI m/m",
-     "impact": "High",
-     "forecast": "-0.1%"
-    }
-   ]
-  },
   "2026-12-16": {
    "v": "CAUTION",
    "short": "news before the open",
