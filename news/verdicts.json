@@ -1,31 +1,6 @@
 {
- "updated": "2026-12-31T02:42+00:00",
+ "updated": "2027-01-01T02:44+00:00",
  "days": {
-  "2026-12-16": {
-   "v": "CAUTION",
-   "short": "news before the open",
-   "reasons": [
-    "RED Core Retail Sales m/m at 8:30am NY (before the open): look at the reaction first. A big spike or big wicks = no trade today.",
-    "RED Retail Sales m/m at 8:30am NY (before the open): look at the reaction first. A big spike or big wicks = no trade today.",
-    "2 red folders today: lower-probability day, A+ setups only."
-   ],
-   "news": [
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "Core Retail Sales m/m",
-     "impact": "High",
-     "forecast": "-0.1%"
-    },
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "Retail Sales m/m",
-     "impact": "High",
-     "forecast": "0.0%"
-    }
-   ]
-  },
   "2026-12-17": {
    "v": "CAUTION",
    "short": "news before the open",

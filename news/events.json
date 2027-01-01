@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-12-16",
   "2026-12-17",
   "2026-12-18",
   "2026-12-20",
@@ -45,13 +44,6 @@
    "title": "Core PCE Price Index m/m",
    "ts": 1798032600
   },
-  "Core Retail Sales m/m|1797427800": {
-   "forecast": "-0.1%",
-   "impact": "High",
-   "previous": "0.6%",
-   "title": "Core Retail Sales m/m",
-   "ts": 1797427800
-  },
   "FOMC Meeting Minutes|1798657200": {
    "forecast": "",
    "impact": "High",
@@ -86,13 +78,6 @@
    "previous": "",
    "title": "President Trump Speaks",
    "ts": 1798468200
-  },
-  "Retail Sales m/m|1797427800": {
-   "forecast": "0.0%",
-   "impact": "High",
-   "previous": "0.2%",
-   "title": "Retail Sales m/m",
-   "ts": 1797427800
   },
   "Revised UoM Consumer Sentiment|1797606000": {
    "forecast": "55.8",
