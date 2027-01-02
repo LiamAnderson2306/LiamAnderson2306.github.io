@@ -1,22 +1,6 @@
 {
- "updated": "2027-01-01T02:44+00:00",
+ "updated": "2027-01-02T02:41+00:00",
  "days": {
-  "2026-12-17": {
-   "v": "CAUTION",
-   "short": "news before the open",
-   "reasons": [
-    "ORANGE Philly Fed Manufacturing Index at 8:30am NY (before the open): look at the reaction first. A big spike or big wicks = no trade today."
-   ],
-   "news": [
-    {
-     "ny": "8:30am",
-     "perth": "9:30pm",
-     "title": "Philly Fed Manufacturing Index",
-     "impact": "Medium",
-     "forecast": "12.3"
-    }
-   ]
-  },
   "2026-12-18": {
    "v": "WAIT",
    "short": "wait till 10:30am NY",

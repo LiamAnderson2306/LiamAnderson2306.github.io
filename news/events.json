@@ -1,6 +1,5 @@
 {
  "covered": [
-  "2026-12-17",
   "2026-12-18",
   "2026-12-20",
   "2026-12-21",
@@ -64,13 +63,6 @@
    "previous": "4.3%",
    "title": "Final GDP q/q",
    "ts": 1798032600
-  },
-  "Philly Fed Manufacturing Index|1797514200": {
-   "forecast": "12.3",
-   "impact": "Medium",
-   "previous": "6.3",
-   "title": "Philly Fed Manufacturing Index",
-   "ts": 1797514200
   },
   "President Trump Speaks|1798468200": {
    "forecast": "",
